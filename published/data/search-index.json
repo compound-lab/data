@@ -20,6 +20,16 @@
     "security_path": "/data/securities/ferrovial-nv.json"
   },
   {
+    "entity_key": "HOCHTIEF AG",
+    "symbol": null,
+    "name": "HOCHTIEF AG",
+    "bbg_ticker": null,
+    "memberships": [
+      "dax"
+    ],
+    "security_path": "/data/securities/hochtief-ag.json"
+  },
+  {
     "entity_key": "SCHNEIDER ELECTRIC SE",
     "symbol": null,
     "name": "SCHNEIDER ELECTRIC SE",
@@ -232,7 +242,7 @@
   {
     "entity_key": "ADS:GR",
     "symbol": "ADS",
-    "name": "ADS.DE",
+    "name": "ADIDAS AG",
     "bbg_ticker": "ADS:GR",
     "memberships": [
       "dax"
@@ -322,7 +332,7 @@
   {
     "entity_key": "AIR:GR",
     "symbol": "AIR",
-    "name": "AIR.PA",
+    "name": "AIRBUS SE",
     "bbg_ticker": "AIR:GR",
     "memberships": [
       "dax"
@@ -402,7 +412,7 @@
   {
     "entity_key": "ALV:GR",
     "symbol": "ALV",
-    "name": "ALV.DE",
+    "name": "ALLIANZ SE",
     "bbg_ticker": "ALV:GR",
     "memberships": [
       "dax"
@@ -812,7 +822,7 @@
   {
     "entity_key": "BAS:GR",
     "symbol": "BAS",
-    "name": "BAS.DE",
+    "name": "BASF SE",
     "bbg_ticker": "BAS:GR",
     "memberships": [
       "dax"
@@ -842,7 +852,7 @@
   {
     "entity_key": "BAYN:GR",
     "symbol": "BAYN",
-    "name": "BAYN.DE",
+    "name": "BAYER AG",
     "bbg_ticker": "BAYN:GR",
     "memberships": [
       "dax"
@@ -912,7 +922,7 @@
   {
     "entity_key": "BEI:GR",
     "symbol": "BEI",
-    "name": "BEI.DE",
+    "name": "BEIERSDORF",
     "bbg_ticker": "BEI:GR",
     "memberships": [
       "dax"
@@ -1022,7 +1032,7 @@
   {
     "entity_key": "BMW:GR",
     "symbol": "BMW",
-    "name": "BMW.DE",
+    "name": "BMW AG",
     "bbg_ticker": "BMW:GR",
     "memberships": [
       "dax"
@@ -1062,7 +1072,7 @@
   {
     "entity_key": "BNR:GR",
     "symbol": "BNR",
-    "name": "BNR.DE",
+    "name": "BRENNTAG SE",
     "bbg_ticker": "BNR:GR",
     "memberships": [
       "dax"
@@ -1292,7 +1302,7 @@
   {
     "entity_key": "CBK:GR",
     "symbol": "CBK",
-    "name": "CBK.DE",
+    "name": "COMMERZBANK AG",
     "bbg_ticker": "CBK:GR",
     "memberships": [
       "dax"
@@ -1632,7 +1642,7 @@
   {
     "entity_key": "CON:GR",
     "symbol": "CON",
-    "name": "CON.DE",
+    "name": "CONTINENTAL AG",
     "bbg_ticker": "CON:GR",
     "memberships": [
       "dax"
@@ -1902,7 +1912,7 @@
   {
     "entity_key": "DB1:GR",
     "symbol": "DB1",
-    "name": "DB1.DE",
+    "name": "DEUTSCHE BÖRSE AG",
     "bbg_ticker": "DB1:GR",
     "memberships": [
       "dax"
@@ -1912,7 +1922,7 @@
   {
     "entity_key": "DBK:GR",
     "symbol": "DBK",
-    "name": "DBK.DE",
+    "name": "DEUTSCHE BANK AG",
     "bbg_ticker": "DBK:GR",
     "memberships": [
       "dax"
@@ -2032,7 +2042,7 @@
   {
     "entity_key": "DHL:GR",
     "symbol": "DHL",
-    "name": "DHL.DE",
+    "name": "DHL GROUP",
     "bbg_ticker": "DHL:GR",
     "memberships": [
       "dax"
@@ -2152,7 +2162,7 @@
   {
     "entity_key": "DTE:GR",
     "symbol": "DTE",
-    "name": "DTE.DE",
+    "name": "DEUTSCHE TELEKOM AG",
     "bbg_ticker": "DTE:GR",
     "memberships": [
       "dax"
@@ -2172,7 +2182,7 @@
   {
     "entity_key": "DTG:GR",
     "symbol": "DTG",
-    "name": "DTG.DE",
+    "name": "DAIMLER TRUCK HOLDING AG",
     "bbg_ticker": "DTG:GR",
     "memberships": [
       "dax"
@@ -2392,7 +2402,7 @@
   {
     "entity_key": "ENR:GR",
     "symbol": "ENR",
-    "name": "ENR.DE",
+    "name": "SIEMENS ENERGY AG",
     "bbg_ticker": "ENR:GR",
     "memberships": [
       "dax"
@@ -2412,7 +2422,7 @@
   {
     "entity_key": "EOAN:GR",
     "symbol": "EOAN",
-    "name": "EOAN.DE",
+    "name": "EON SE",
     "bbg_ticker": "EOAN:GR",
     "memberships": [
       "dax"
@@ -2792,7 +2802,7 @@
   {
     "entity_key": "FME:GR",
     "symbol": "FME",
-    "name": "FME.DE",
+    "name": "FRESENIUS MEDICAL CARE AG",
     "bbg_ticker": "FME:GR",
     "memberships": [
       "dax"
@@ -2822,7 +2832,7 @@
   {
     "entity_key": "FRE:GR",
     "symbol": "FRE",
-    "name": "FRE.DE",
+    "name": "FRESENIUS SE & CO. KGAA",
     "bbg_ticker": "FRE:GR",
     "memberships": [
       "dax"
@@ -2882,7 +2892,7 @@
   {
     "entity_key": "G1A:GR",
     "symbol": "G1A",
-    "name": "G1A.DE",
+    "name": "GEA GROUP AG",
     "bbg_ticker": "G1A:GR",
     "memberships": [
       "dax"
@@ -2892,7 +2902,7 @@
   {
     "entity_key": "G24:GR",
     "symbol": "G24",
-    "name": "G24.DE",
+    "name": "SCOUT24 SE",
     "bbg_ticker": "G24:GR",
     "memberships": [
       "dax"
@@ -3192,7 +3202,7 @@
   {
     "entity_key": "HEI:GR",
     "symbol": "HEI",
-    "name": "HEI.DE",
+    "name": "HEIDELBERG MATERIALS AG",
     "bbg_ticker": "HEI:GR",
     "memberships": [
       "dax"
@@ -3202,7 +3212,7 @@
   {
     "entity_key": "HEN3:GR",
     "symbol": "HEN3",
-    "name": "HEN3.DE",
+    "name": "HENKEL AG & CO. KGAA",
     "bbg_ticker": "HEN3:GR",
     "memberships": [
       "dax"
@@ -3262,7 +3272,7 @@
   {
     "entity_key": "HNR1:GR",
     "symbol": "HNR1",
-    "name": "HNR1.DE",
+    "name": "HANNOVER RE",
     "bbg_ticker": "HNR1:GR",
     "memberships": [
       "dax"
@@ -3542,7 +3552,7 @@
   {
     "entity_key": "IFX:GR",
     "symbol": "IFX",
-    "name": "IFX.DE",
+    "name": "INFINEON TECHNOLOGIES AG",
     "bbg_ticker": "IFX:GR",
     "memberships": [
       "dax"
@@ -4292,7 +4302,7 @@
   {
     "entity_key": "MBG:GR",
     "symbol": "MBG",
-    "name": "MBG.DE",
+    "name": "MERCEDES-BENZ GROUP AG",
     "bbg_ticker": "MBG:GR",
     "memberships": [
       "dax"
@@ -4512,7 +4522,7 @@
   {
     "entity_key": "MRK:GR",
     "symbol": "MRK",
-    "name": "MRK.DE",
+    "name": "MERCK KGAA",
     "bbg_ticker": "MRK:GR",
     "memberships": [
       "dax"
@@ -4672,7 +4682,7 @@
   {
     "entity_key": "MTX:GR",
     "symbol": "MTX",
-    "name": "MTX.DE",
+    "name": "MTU AERO ENGINES AG",
     "bbg_ticker": "MTX:GR",
     "memberships": [
       "dax"
@@ -4692,7 +4702,7 @@
   {
     "entity_key": "MUV2:GR",
     "symbol": "MUV2",
-    "name": "MUV2.DE",
+    "name": "MUNICH RE",
     "bbg_ticker": "MUV2:GR",
     "memberships": [
       "dax"
@@ -5070,16 +5080,6 @@
     "security_path": "/data/securities/p-p-us.json"
   },
   {
-    "entity_key": "PAH3:GR",
-    "symbol": "PAH3",
-    "name": "PAH3.DE",
-    "bbg_ticker": "PAH3:GR",
-    "memberships": [
-      "dax"
-    ],
-    "security_path": "/data/securities/pah3-gr.json"
-  },
-  {
     "entity_key": "PANW PANW:US",
     "symbol": "PANW PANW",
     "name": "Palo Alto Networks",
@@ -5442,7 +5442,7 @@
   {
     "entity_key": "QIA:GR",
     "symbol": "QIA",
-    "name": "QIA.DE",
+    "name": "QIAGEN N.V.",
     "bbg_ticker": "QIA:GR",
     "memberships": [
       "dax"
@@ -5532,7 +5532,7 @@
   {
     "entity_key": "RHM:GR",
     "symbol": "RHM",
-    "name": "RHM.DE",
+    "name": "RHEINMETALL AG",
     "bbg_ticker": "RHM:GR",
     "memberships": [
       "dax"
@@ -5722,7 +5722,7 @@
   {
     "entity_key": "RWE:GR",
     "symbol": "RWE",
-    "name": "RWE.DE",
+    "name": "RWE AG",
     "bbg_ticker": "RWE:GR",
     "memberships": [
       "dax"
@@ -5772,7 +5772,7 @@
   {
     "entity_key": "SAP:GR",
     "symbol": "SAP",
-    "name": "SAP.DE",
+    "name": "SAP SE",
     "bbg_ticker": "SAP:GR",
     "memberships": [
       "dax"
@@ -5882,7 +5882,7 @@
   {
     "entity_key": "SHL:GR",
     "symbol": "SHL",
-    "name": "SHL.DE",
+    "name": "SIEMENS HEALTHINEERS AG",
     "bbg_ticker": "SHL:GR",
     "memberships": [
       "dax"
@@ -5902,7 +5902,7 @@
   {
     "entity_key": "SIE:GR",
     "symbol": "SIE",
-    "name": "SIE.DE",
+    "name": "SIEMENS AG",
     "bbg_ticker": "SIE:GR",
     "memberships": [
       "dax"
@@ -6222,7 +6222,7 @@
   {
     "entity_key": "SY1:GR",
     "symbol": "SY1",
-    "name": "SY1.DE",
+    "name": "SYMRISE AG",
     "bbg_ticker": "SY1:GR",
     "memberships": [
       "dax"
@@ -6782,7 +6782,7 @@
   {
     "entity_key": "VNA:GR",
     "symbol": "VNA",
-    "name": "VNA.DE",
+    "name": "VONOVIA SE",
     "bbg_ticker": "VNA:GR",
     "memberships": [
       "dax"
@@ -6802,7 +6802,7 @@
   {
     "entity_key": "VOW3:GR",
     "symbol": "VOW3",
-    "name": "VOW3.DE",
+    "name": "VOLKSWAGEN AG",
     "bbg_ticker": "VOW3:GR",
     "memberships": [
       "dax"
@@ -7142,7 +7142,7 @@
   {
     "entity_key": "ZAL:GR",
     "symbol": "ZAL",
-    "name": "ZAL.DE",
+    "name": "ZALANDO SE",
     "bbg_ticker": "ZAL:GR",
     "memberships": [
       "dax"
