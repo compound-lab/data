@@ -1,7 +1,7 @@
 {
   "dataset": "ftse",
-  "current_date": "2026-12-02",
-  "previous_date": "2026-12-01",
+  "current_date": "2026-12-03",
+  "previous_date": "2026-12-02",
   "added": [],
   "removed": [],
   "changed": [
@@ -10,20 +10,20 @@
       "name": "Airtel Africa Plc ORD USD0.50",
       "fields": {
         "price": {
-          "previous": 271.2,
-          "current": 281.2
+          "previous": 281.2,
+          "current": 278.0
         },
         "change": {
-          "previous": 5.8,
-          "current": 10.0
+          "previous": 10.0,
+          "current": 3.2
         },
         "change_pct": {
-          "previous": -2.09,
-          "current": 3.69
+          "previous": 3.69,
+          "current": -1.14
         },
         "market_cap_m": {
-          "previous": 10005.78,
-          "current": 9796.27
+          "previous": 9796.27,
+          "current": 10152.85
         }
       }
     },
@@ -32,20 +32,20 @@
       "name": "Anglo American Plc ORD USD0.623855311355311",
       "fields": {
         "price": {
-          "previous": 3464.0,
-          "current": 3511.0
+          "previous": 3511.0,
+          "current": 3590.0
         },
         "change": {
-          "previous": 84.0,
-          "current": 47.0
+          "previous": 47.0,
+          "current": 79.0
         },
         "change_pct": {
-          "previous": 2.48,
-          "current": 1.36
+          "previous": 1.36,
+          "current": 2.25
         },
         "market_cap_m": {
-          "previous": 39818.1,
-          "current": 40807.66
+          "previous": 40807.66,
+          "current": 41361.35
         }
       }
     },
@@ -54,20 +54,20 @@
       "name": "Aberdeen Group Plc ORD 13 61/63P",
       "fields": {
         "price": {
-          "previous": 224.8,
-          "current": 234.4
+          "previous": 234.4,
+          "current": 240.2
         },
         "change": {
-          "previous": 0.6,
-          "current": 9.6
+          "previous": 9.6,
+          "current": 5.8
         },
         "change_pct": {
-          "previous": 0.27,
-          "current": 4.27
+          "previous": 4.27,
+          "current": 2.47
         },
         "market_cap_m": {
-          "previous": 4126.95,
-          "current": 4138.0
+          "previous": 4138.0,
+          "current": 4314.71
         }
       }
     },
@@ -76,20 +76,20 @@
       "name": "Associated British Foods Plc ORD 5 15/22P",
       "fields": {
         "price": {
-          "previous": 1961.0,
-          "current": 1963.0
+          "previous": 1963.0,
+          "current": 1951.0
         },
         "change": {
-          "previous": 5.5,
-          "current": 2.0
+          "previous": 2.0,
+          "current": 12.0
         },
         "change_pct": {
-          "previous": 0.28,
-          "current": 0.1
+          "previous": 0.1,
+          "current": -0.61
         },
         "market_cap_m": {
-          "previous": 13746.13,
-          "current": 13784.79
+          "previous": 13784.79,
+          "current": 13798.85
         }
       }
     },
@@ -98,20 +98,20 @@
       "name": "Admiral Group Plc ORD 0.1P",
       "fields": {
         "price": {
-          "previous": 3938.0,
-          "current": 3976.0
+          "previous": 3976.0,
+          "current": 3932.0
         },
         "change": {
-          "previous": 8.0,
-          "current": 38.0
+          "previous": 38.0,
+          "current": 44.0
         },
         "change_pct": {
-          "previous": -0.2,
-          "current": 0.96
+          "previous": 0.96,
+          "current": -1.11
         },
         "market_cap_m": {
-          "previous": 12039.19,
-          "current": 12014.78
+          "previous": 12014.78,
+          "current": 12130.72
         }
       }
     },
@@ -120,20 +120,20 @@
       "name": "Alliance Witan Plc ORD 2.5P",
       "fields": {
         "price": {
-          "previous": 1360.0,
-          "current": 1356.0
+          "previous": 1356.0,
+          "current": 1367.0
         },
         "change": {
-          "previous": 15.0,
-          "current": 4.0
+          "previous": 4.0,
+          "current": 11.0
         },
         "change_pct": {
-          "previous": 1.11,
-          "current": -0.29
+          "previous": -0.29,
+          "current": 0.81
         },
         "market_cap_m": {
-          "previous": 4841.8,
-          "current": 4892.4
+          "previous": 4892.4,
+          "current": 4873.94
         }
       }
     },
@@ -142,16 +142,20 @@
       "name": "Antofagasta Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 2844.0,
-          "current": 2905.0
+          "previous": 2905.0,
+          "current": 2946.0
         },
         "change": {
-          "previous": 60.0,
-          "current": 61.0
+          "previous": 61.0,
+          "current": 41.0
+        },
+        "change_pct": {
+          "previous": 2.15,
+          "current": 1.41
         },
         "market_cap_m": {
-          "previous": 27446.25,
-          "current": 28037.76
+          "previous": 28037.76,
+          "current": 28639.14
         }
       }
     },
@@ -160,20 +164,16 @@
       "name": "Autotrader Group Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 531.2,
-          "current": 537.6
-        },
-        "change": {
-          "previous": 0.8,
-          "current": 6.4
+          "previous": 537.6,
+          "current": 544.0
         },
         "change_pct": {
-          "previous": 0.15,
-          "current": 1.21
+          "previous": 1.21,
+          "current": 1.19
         },
         "market_cap_m": {
-          "previous": 4012.58,
-          "current": 4018.63
+          "previous": 4018.63,
+          "current": 4064.9
         }
       }
     },
@@ -182,20 +182,20 @@
       "name": "Aviva Plc ORD 32 17/19P",
       "fields": {
         "price": {
-          "previous": 753.8,
-          "current": 763.2
+          "previous": 763.2,
+          "current": 749.6
         },
         "change": {
-          "previous": 7.0,
-          "current": 9.4
+          "previous": 9.4,
+          "current": 13.6
         },
         "change_pct": {
-          "previous": 0.94,
-          "current": 1.25
+          "previous": 1.25,
+          "current": -1.78
         },
         "market_cap_m": {
-          "previous": 22414.87,
-          "current": 22624.97
+          "previous": 22624.97,
+          "current": 22907.1
         }
       }
     },
@@ -204,20 +204,20 @@
       "name": "Astrazeneca Plc ORD SHS $0.25",
       "fields": {
         "price": {
-          "previous": 14106.0,
-          "current": 14394.0
+          "previous": 14394.0,
+          "current": 14322.0
         },
         "change": {
-          "previous": 252.0,
-          "current": 288.0
+          "previous": 288.0,
+          "current": 72.0
         },
         "change_pct": {
-          "previous": 1.82,
-          "current": 2.04
+          "previous": 2.04,
+          "current": -0.5
         },
         "market_cap_m": {
-          "previous": 214884.58,
-          "current": 218793.26
+          "previous": 218793.26,
+          "current": 223261.33
         }
       }
     },
@@ -226,20 +226,20 @@
       "name": "Bae Systems Plc ORD 2.5P",
       "fields": {
         "price": {
-          "previous": 1950.0,
-          "current": 1991.0
+          "previous": 1991.0,
+          "current": 2052.0
         },
         "change": {
-          "previous": 25.0,
-          "current": 41.0
+          "previous": 41.0,
+          "current": 61.0
         },
         "change_pct": {
-          "previous": 1.3,
-          "current": 2.1
+          "previous": 2.1,
+          "current": 3.06
         },
         "market_cap_m": {
-          "previous": 57669.76,
-          "current": 58418.71
+          "previous": 58418.71,
+          "current": 59666.09
         }
       }
     },
@@ -248,20 +248,20 @@
       "name": "Babcock International Group Plc ORD 60P",
       "fields": {
         "price": {
-          "previous": 1117.0,
-          "current": 1150.5
+          "previous": 1150.5,
+          "current": 1179.5
         },
         "change": {
-          "previous": 22.0,
-          "current": 33.5
+          "previous": 33.5,
+          "current": 29.0
         },
         "change_pct": {
-          "previous": 2.01,
-          "current": 3.0
+          "previous": 3.0,
+          "current": 2.52
         },
         "market_cap_m": {
-          "previous": 5325.61,
-          "current": 5432.61
+          "previous": 5432.61,
+          "current": 5595.22
         }
       }
     },
@@ -270,20 +270,20 @@
       "name": "Barclays Plc ORD 25P",
       "fields": {
         "price": {
-          "previous": 415.25,
-          "current": 417.0
+          "previous": 417.0,
+          "current": 414.15
         },
         "change": {
-          "previous": 4.1,
-          "current": 1.75
+          "previous": 1.75,
+          "current": 2.85
         },
         "change_pct": {
-          "previous": 1.0,
-          "current": 0.42
+          "previous": 0.42,
+          "current": -0.68
         },
         "market_cap_m": {
-          "previous": 54553.87,
-          "current": 55097.89
+          "previous": 55097.89,
+          "current": 55320.77
         }
       }
     },
@@ -292,20 +292,20 @@
       "name": "British American Tobacco Plc ORD 25P",
       "fields": {
         "price": {
-          "previous": 4609.0,
-          "current": 4666.0
+          "previous": 4666.0,
+          "current": 4590.0
         },
         "change": {
-          "previous": 2.0,
-          "current": 57.0
+          "previous": 57.0,
+          "current": 76.0
         },
         "change_pct": {
-          "previous": -0.04,
-          "current": 1.24
+          "previous": 1.24,
+          "current": -1.63
         },
         "market_cap_m": {
-          "previous": 99244.73,
-          "current": 99201.68
+          "previous": 99201.68,
+          "current": 100433.99
         }
       }
     },
@@ -314,16 +314,20 @@
       "name": "Tritax Big Box Reit Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 142.3,
-          "current": 142.9
+          "previous": 142.9,
+          "current": 144.8
+        },
+        "change": {
+          "previous": 0.6,
+          "current": 1.9
         },
         "change_pct": {
-          "previous": -0.42,
-          "current": 0.42
+          "previous": 0.42,
+          "current": 1.33
         },
         "market_cap_m": {
-          "previous": 4183.99,
-          "current": 4166.42
+          "previous": 4166.42,
+          "current": 4183.99
         }
       }
     },
@@ -332,20 +336,20 @@
       "name": "Balfour Beatty Plc ORD 50P",
       "fields": {
         "price": {
-          "previous": 913.0,
-          "current": 933.0
+          "previous": 933.0,
+          "current": 947.0
         },
         "change": {
-          "previous": 17.0,
-          "current": 20.0
+          "previous": 20.0,
+          "current": 14.0
         },
         "change_pct": {
-          "previous": 1.9,
-          "current": 2.19
+          "previous": 2.19,
+          "current": 1.5
         },
         "market_cap_m": {
-          "previous": 4213.18,
-          "current": 4293.12
+          "previous": 4293.12,
+          "current": 4386.31
         }
       }
     },
@@ -354,20 +358,20 @@
       "name": "Lion Finance Group Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 12090.0,
-          "current": 12290.0
+          "previous": 12290.0,
+          "current": 12310.0
         },
         "change": {
-          "previous": 40.0,
-          "current": 200.0
+          "previous": 200.0,
+          "current": 20.0
         },
         "change_pct": {
-          "previous": 0.33,
-          "current": 1.65
+          "previous": 1.65,
+          "current": 0.16
         },
         "market_cap_m": {
-          "previous": 5169.69,
-          "current": 5186.85
+          "previous": 5186.85,
+          "current": 5272.65
         }
       }
     },
@@ -376,20 +380,20 @@
       "name": "British Land Company Plc ORD 25P",
       "fields": {
         "price": {
-          "previous": 440.0,
-          "current": 437.4
+          "previous": 437.4,
+          "current": 427.8
         },
         "change": {
-          "previous": 2.4,
-          "current": 2.6
+          "previous": 2.6,
+          "current": 9.6
         },
         "change_pct": {
-          "previous": 0.55,
-          "current": -0.59
+          "previous": -0.59,
+          "current": -2.19
         },
         "market_cap_m": {
-          "previous": 4486.51,
-          "current": 4511.35
+          "previous": 4511.35,
+          "current": 4484.69
         }
       }
     },
@@ -397,21 +401,17 @@
       "entity_key": "BNZL:LN",
       "name": "Bunzl Plc ORD 32 1/7P",
       "fields": {
-        "price": {
-          "previous": 2962.0,
-          "current": 2954.0
-        },
         "change": {
-          "previous": 24.0,
-          "current": 8.0
+          "previous": 8.0,
+          "current": null
         },
         "change_pct": {
-          "previous": 0.82,
-          "current": -0.27
+          "previous": -0.27,
+          "current": null
         },
         "market_cap_m": {
-          "previous": 9226.06,
-          "current": 9301.42
+          "previous": 9301.42,
+          "current": 9276.3
         }
       }
     },
@@ -420,20 +420,20 @@
       "name": "Bp Plc $0.25",
       "fields": {
         "price": {
-          "previous": 570.2,
-          "current": 577.3
+          "previous": 577.3,
+          "current": 569.9
         },
         "change": {
-          "previous": 7.8,
-          "current": 7.1
+          "previous": 7.1,
+          "current": 7.4
         },
         "change_pct": {
-          "previous": 1.39,
-          "current": 1.25
+          "previous": 1.25,
+          "current": -1.28
         },
         "market_cap_m": {
-          "previous": 88330.72,
-          "current": 89555.79
+          "previous": 89555.79,
+          "current": 90673.01
         }
       }
     },
@@ -442,20 +442,20 @@
       "name": "Burberry Group Plc ORD 0.05P",
       "fields": {
         "price": {
-          "previous": 1178.5,
-          "current": 1183.0
+          "previous": 1183.0,
+          "current": 1201.5
         },
         "change": {
-          "previous": 1.0,
-          "current": 4.5
+          "previous": 4.5,
+          "current": 18.5
         },
         "change_pct": {
-          "previous": 0.09,
-          "current": 0.38
+          "previous": 0.38,
+          "current": 1.56
         },
         "market_cap_m": {
-          "previous": 4284.41,
-          "current": 4288.05
+          "previous": 4288.05,
+          "current": 4304.45
         }
       }
     },
@@ -464,20 +464,20 @@
       "name": "Bt Group Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 202.2,
-          "current": 205.0
+          "previous": 205.0,
+          "current": 204.0
         },
         "change": {
-          "previous": 0.3,
-          "current": 2.8
+          "previous": 2.8,
+          "current": 1.0
         },
         "change_pct": {
-          "previous": 0.15,
-          "current": 1.39
+          "previous": 1.39,
+          "current": -0.49
         },
         "market_cap_m": {
-          "previous": 20124.66,
-          "current": 20154.57
+          "previous": 20154.57,
+          "current": 20433.66
         }
       }
     },
@@ -486,20 +486,20 @@
       "name": "Barratt Redrow Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 290.0,
-          "current": 284.0
+          "previous": 284.0,
+          "current": 285.7
         },
         "change": {
-          "previous": 3.8,
-          "current": 6.0
+          "previous": 6.0,
+          "current": 1.7
         },
         "change_pct": {
-          "previous": -1.29,
-          "current": -2.07
+          "previous": -2.07,
+          "current": 0.6
         },
         "market_cap_m": {
-          "previous": 3991.39,
-          "current": 3939.77
+          "previous": 3939.77,
+          "current": 3856.04
         }
       }
     },
@@ -508,20 +508,20 @@
       "name": "Computacenter Plc ORD 7 5/9P",
       "fields": {
         "price": {
-          "previous": 4394.0,
-          "current": 4480.0
+          "previous": 4480.0,
+          "current": 4588.0
         },
         "change": {
-          "previous": 32.0,
-          "current": 86.0
+          "previous": 86.0,
+          "current": 108.0
         },
         "change_pct": {
-          "previous": 0.73,
-          "current": 1.96
+          "previous": 1.96,
+          "current": 2.41
         },
         "market_cap_m": {
-          "previous": 4634.36,
-          "current": 4668.36
+          "previous": 4668.36,
+          "current": 4759.73
         }
       }
     },
@@ -530,20 +530,20 @@
       "name": "Coca-cola Europacific Partners Plc ORD EUR0.01 (DI)",
       "fields": {
         "price": {
-          "previous": 8895.0,
-          "current": 9085.0
+          "previous": 9085.0,
+          "current": 9155.0
         },
         "change": {
-          "previous": 10.0,
-          "current": 190.0
+          "previous": 190.0,
+          "current": 70.0
         },
         "change_pct": {
-          "previous": 0.11,
-          "current": 2.14
+          "previous": 2.14,
+          "current": 0.77
         },
         "market_cap_m": {
-          "previous": 39214.63,
-          "current": 39095.45
+          "previous": 39095.45,
+          "current": 39915.76
         }
       }
     },
@@ -552,20 +552,20 @@
       "name": "Coca-cola Hbc Ag ORD CHF6.70 (CDI)",
       "fields": {
         "price": {
-          "previous": 4326.0,
-          "current": 4400.0
+          "previous": 4400.0,
+          "current": 4430.0
         },
         "change": {
-          "previous": 50.0,
-          "current": 74.0
+          "previous": 74.0,
+          "current": 30.0
         },
         "change_pct": {
-          "previous": 1.17,
-          "current": 1.71
+          "previous": 1.71,
+          "current": 0.68
         },
         "market_cap_m": {
-          "previous": 16483.65,
-          "current": 16676.39
+          "previous": 16676.39,
+          "current": 16961.66
         }
       }
     },
@@ -574,20 +574,20 @@
       "name": "Centrica Plc ORD 6 14/81P",
       "fields": {
         "price": {
-          "previous": 154.15,
-          "current": 155.65
+          "previous": 155.65,
+          "current": 155.6
         },
         "change": {
-          "previous": 4.95,
-          "current": 1.5
+          "previous": 1.5,
+          "current": 0.05
         },
         "change_pct": {
-          "previous": 3.32,
-          "current": 0.97
+          "previous": 0.97,
+          "current": -0.03
         },
         "market_cap_m": {
-          "previous": 6892.41,
-          "current": 7121.08
+          "previous": 7121.08,
+          "current": 7190.39
         }
       }
     },
@@ -596,20 +596,20 @@
       "name": "Compass Group Plc ORD 11 1/20P",
       "fields": {
         "price": {
-          "previous": 35.43,
-          "current": 36.08
+          "previous": 36.08,
+          "current": 36.19
         },
         "change": {
-          "previous": 0.13,
-          "current": 0.65
+          "previous": 0.65,
+          "current": 0.11
         },
         "change_pct": {
-          "previous": -0.37,
-          "current": 1.83
+          "previous": 1.83,
+          "current": 0.3
         },
         "market_cap_m": {
-          "previous": 46378.28,
-          "current": 46286.83
+          "previous": 46286.83,
+          "current": 47154.12
         }
       }
     },
@@ -618,20 +618,20 @@
       "name": "Croda International Plc ORD 10.609756P",
       "fields": {
         "price": {
-          "previous": 3918.0,
-          "current": 3962.0
+          "previous": 3962.0,
+          "current": 4000.0
         },
         "change": {
-          "previous": 42.0,
-          "current": 44.0
+          "previous": 44.0,
+          "current": 38.0
         },
         "change_pct": {
-          "previous": 1.08,
-          "current": 1.12
+          "previous": 1.12,
+          "current": 0.96
         },
         "market_cap_m": {
-          "previous": 5412.27,
-          "current": 5470.92
+          "previous": 5470.92,
+          "current": 5532.36
         }
       }
     },
@@ -640,20 +640,20 @@
       "name": "Convatec Group Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 276.6,
-          "current": 279.4
+          "previous": 279.4,
+          "current": 278.4
         },
         "change": {
-          "previous": 3.0,
-          "current": 2.8
+          "previous": 2.8,
+          "current": 1.0
         },
         "change_pct": {
-          "previous": 1.1,
-          "current": 1.01
+          "previous": 1.01,
+          "current": -0.36
         },
         "market_cap_m": {
-          "previous": 5208.83,
-          "current": 5265.95
+          "previous": 5265.95,
+          "current": 5324.42
         }
       }
     },
@@ -662,12 +662,20 @@
       "name": "Dcc Energy Plc ORD EUR0.25 (CDI)",
       "fields": {
         "price": {
-          "previous": 6475.0,
-          "current": 6485.0
+          "previous": 6485.0,
+          "current": 6480.0
+        },
+        "change": {
+          "previous": 10.0,
+          "current": 5.0
+        },
+        "change_pct": {
+          "previous": 0.15,
+          "current": -0.08
         },
         "market_cap_m": {
-          "previous": 5525.56,
-          "current": 5534.11
+          "previous": 5534.11,
+          "current": 5542.65
         }
       }
     },
@@ -676,20 +684,20 @@
       "name": "Diageo Plc ORD 28 101/108P",
       "fields": {
         "price": {
-          "previous": 1926.0,
-          "current": 1997.5
+          "previous": 1997.5,
+          "current": 1985.5
         },
         "change": {
-          "previous": 8.5,
-          "current": 71.5
+          "previous": 71.5,
+          "current": 12.0
         },
         "change_pct": {
-          "previous": 0.44,
-          "current": 3.71
+          "previous": 3.71,
+          "current": -0.6
         },
         "market_cap_m": {
-          "previous": 42714.07,
-          "current": 42903.42
+          "previous": 42903.42,
+          "current": 44496.14
         }
       }
     },
@@ -698,20 +706,20 @@
       "name": "Diploma Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 6890.0,
-          "current": 7010.0
+          "previous": 7010.0,
+          "current": 7260.0
         },
         "change": {
-          "previous": 55.0,
-          "current": 120.0
+          "previous": 120.0,
+          "current": 250.0
         },
         "change_pct": {
-          "previous": 0.81,
-          "current": 1.74
+          "previous": 1.74,
+          "current": 3.57
         },
         "market_cap_m": {
-          "previous": 9180.59,
-          "current": 9254.47
+          "previous": 9254.47,
+          "current": 9433.11
         }
       }
     },
@@ -720,20 +728,20 @@
       "name": "Endeavour Mining Plc ORD USD0.01",
       "fields": {
         "price": {
-          "previous": 3425.0,
-          "current": 3512.0
+          "previous": 3512.0,
+          "current": 3609.0
         },
         "change": {
-          "previous": 15.0,
-          "current": 87.0
+          "previous": 87.0,
+          "current": 97.0
         },
         "change_pct": {
-          "previous": -0.44,
-          "current": 2.54
+          "previous": 2.54,
+          "current": 2.76
         },
         "market_cap_m": {
-          "previous": 8280.98,
-          "current": 8292.15
+          "previous": 8292.15,
+          "current": 8485.78
         }
       }
     },
@@ -742,20 +750,20 @@
       "name": "Experian Plc ORD USD0.10",
       "fields": {
         "price": {
-          "previous": 3122.0,
-          "current": 3165.0
+          "previous": 3165.0,
+          "current": 3133.0
         },
         "change": {
-          "previous": 3.0,
-          "current": 43.0
+          "previous": 43.0,
+          "current": 32.0
         },
         "change_pct": {
-          "previous": -0.1,
-          "current": 1.38
+          "previous": 1.38,
+          "current": -1.01
         },
         "market_cap_m": {
-          "previous": 27439.48,
-          "current": 27372.2
+          "previous": 27372.2,
+          "current": 27749.2
         }
       }
     },
@@ -764,20 +772,20 @@
       "name": "Easyjet Plc ORD 27 2/7P",
       "fields": {
         "price": {
-          "previous": 690.8,
-          "current": 691.8
+          "previous": 691.8,
+          "current": 693.4
         },
         "change": {
-          "previous": 1.8,
-          "current": 1.0
+          "previous": 1.0,
+          "current": 1.6
         },
         "change_pct": {
-          "previous": 0.26,
-          "current": 0.14
+          "previous": 0.14,
+          "current": 0.23
         },
         "market_cap_m": {
-          "previous": 5222.69,
-          "current": 5236.33
+          "previous": 5236.33,
+          "current": 5243.91
         }
       }
     },
@@ -786,20 +794,20 @@
       "name": "F&c Investment Trust Plc ORD 6.25P",
       "fields": {
         "price": {
-          "previous": 335.4,
-          "current": 337.4
+          "previous": 337.4,
+          "current": 339.8
         },
         "change": {
-          "previous": 4.2,
-          "current": 2.0
+          "previous": 2.0,
+          "current": 2.4
         },
         "change_pct": {
-          "previous": 1.27,
-          "current": 0.6
+          "previous": 0.6,
+          "current": 0.71
         },
         "market_cap_m": {
-          "previous": 6109.84,
-          "current": 6187.32
+          "previous": 6187.32,
+          "current": 6222.28
         }
       }
     },
@@ -808,20 +816,20 @@
       "name": "Fresnillo Plc ORD USD0.50",
       "fields": {
         "price": {
-          "previous": 2299.0,
-          "current": 2311.0
+          "previous": 2311.0,
+          "current": 2428.0
         },
         "change": {
-          "previous": 9.0,
-          "current": 12.0
+          "previous": 12.0,
+          "current": 117.0
         },
         "change_pct": {
-          "previous": 0.39,
-          "current": 0.52
+          "previous": 0.52,
+          "current": 5.06
         },
         "market_cap_m": {
-          "previous": 16874.86,
-          "current": 16941.18
+          "previous": 16941.18,
+          "current": 17029.61
         }
       }
     },
@@ -830,20 +838,20 @@
       "name": "Games Workshop Group Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 16080.0,
-          "current": 16400.0
+          "previous": 16400.0,
+          "current": 16520.0
         },
         "change": {
-          "previous": 160.0,
-          "current": 320.0
+          "previous": 320.0,
+          "current": 120.0
         },
         "change_pct": {
-          "previous": -0.98,
-          "current": 1.99
+          "previous": 1.99,
+          "current": 0.73
         },
         "market_cap_m": {
-          "previous": 5373.34,
-          "current": 5320.4
+          "previous": 5320.4,
+          "current": 5426.28
         }
       }
     },
@@ -852,20 +860,20 @@
       "name": "Glencore Plc ORD USD0.01",
       "fields": {
         "price": {
-          "previous": 486.25,
-          "current": 485.75
+          "previous": 485.75,
+          "current": 491.15
         },
         "change": {
-          "previous": 18.3,
-          "current": 0.5
+          "previous": 0.5,
+          "current": 5.4
         },
         "change_pct": {
-          "previous": 3.91,
-          "current": -0.1
+          "previous": -0.1,
+          "current": 1.11
         },
         "market_cap_m": {
-          "previous": 54706.11,
-          "current": 56845.48
+          "previous": 56845.48,
+          "current": 56787.03
         }
       }
     },
@@ -874,20 +882,20 @@
       "name": "Gsk Plc ORD 31 1/4P",
       "fields": {
         "price": {
-          "previous": 1919.5,
-          "current": 1946.5
+          "previous": 1946.5,
+          "current": 1983.0
         },
         "change": {
-          "previous": 26.5,
-          "current": 27.0
+          "previous": 27.0,
+          "current": 36.5
         },
         "change_pct": {
-          "previous": -1.36,
-          "current": 1.41
+          "previous": 1.41,
+          "current": 1.88
         },
         "market_cap_m": {
-          "previous": 79152.6,
-          "current": 78074.72
+          "previous": 78074.72,
+          "current": 79172.93
         }
       }
     },
@@ -896,20 +904,20 @@
       "name": "Halma Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 3568.0,
-          "current": 3584.0
+          "previous": 3584.0,
+          "current": 3730.0
         },
         "change": {
-          "previous": 20.0,
-          "current": 16.0
+          "previous": 16.0,
+          "current": 146.0
         },
         "change_pct": {
-          "previous": -0.56,
-          "current": 0.45
+          "previous": 0.45,
+          "current": 4.07
         },
         "market_cap_m": {
-          "previous": 13621.67,
-          "current": 13545.75
+          "previous": 13545.75,
+          "current": 13606.49
         }
       }
     },
@@ -918,20 +926,20 @@
       "name": "Haleon Plc ORD GBP0.01",
       "fields": {
         "price": {
-          "previous": 357.3,
-          "current": 364.2
+          "previous": 364.2,
+          "current": 361.8
         },
         "change": {
-          "previous": 0.5,
-          "current": 6.9
+          "previous": 6.9,
+          "current": 2.4
         },
         "change_pct": {
-          "previous": -0.14,
-          "current": 1.93
+          "previous": 1.93,
+          "current": -0.66
         },
         "market_cap_m": {
-          "previous": 31310.21,
-          "current": 31266.45
+          "previous": 31266.45,
+          "current": 31861.79
         }
       }
     },
@@ -940,20 +948,20 @@
       "name": "Hsbc Holdings Plc ORD $0.50 (UK REG)",
       "fields": {
         "price": {
-          "previous": 1279.4,
-          "current": 1293.0
+          "previous": 1293.0,
+          "current": 1288.4
         },
         "change": {
-          "previous": 20.0,
-          "current": 13.6
+          "previous": 13.6,
+          "current": 4.6
         },
         "change_pct": {
-          "previous": 1.59,
-          "current": 1.06
+          "previous": 1.06,
+          "current": -0.36
         },
         "market_cap_m": {
-          "previous": 215571.19,
-          "current": 218986.27
+          "previous": 218986.27,
+          "current": 221294.7
         }
       }
     },
@@ -962,20 +970,20 @@
       "name": "Hiscox Ltd ORD 6.5P (DI)",
       "fields": {
         "price": {
-          "previous": 1974.0,
-          "current": 1991.0
+          "previous": 1991.0,
+          "current": 1961.0
         },
         "change": {
-          "previous": 11.0,
-          "current": 17.0
+          "previous": 17.0,
+          "current": 30.0
         },
         "change_pct": {
-          "previous": 0.56,
-          "current": 0.86
+          "previous": 0.86,
+          "current": -1.51
         },
         "market_cap_m": {
-          "previous": 6178.11,
-          "current": 6212.73
+          "previous": 6212.73,
+          "current": 6266.13
         }
       }
     },
@@ -984,20 +992,20 @@
       "name": "Howden Joinery Group Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 800.5,
-          "current": 771.0
+          "previous": 771.0,
+          "current": 786.5
         },
         "change": {
-          "previous": 8.0,
-          "current": 29.5
+          "previous": 29.5,
+          "current": 15.5
         },
         "change_pct": {
-          "previous": -0.99,
-          "current": -3.69
+          "previous": -3.69,
+          "current": 2.01
         },
         "market_cap_m": {
-          "previous": 4370.89,
-          "current": 4327.64
+          "previous": 4327.64,
+          "current": 4168.16
         }
       }
     },
@@ -1006,20 +1014,20 @@
       "name": "International Consolidated Airlines Group S.a. ORD EUR0.10 (CDI)",
       "fields": {
         "price": {
-          "previous": 450.8,
-          "current": 453.3
+          "previous": 453.3,
+          "current": 455.4
         },
         "change": {
-          "previous": 5.8,
-          "current": 2.5
+          "previous": 2.5,
+          "current": 2.1
         },
         "change_pct": {
-          "previous": 1.3,
-          "current": 0.56
+          "previous": 0.56,
+          "current": 0.46
         },
         "market_cap_m": {
-          "previous": 19227.76,
-          "current": 19459.84
+          "previous": 19459.84,
+          "current": 19562.95
         }
       }
     },
@@ -1028,20 +1036,20 @@
       "name": "Icg Plc ORD 26 1/4P",
       "fields": {
         "price": {
-          "previous": 1856.0,
-          "current": 1844.0
+          "previous": 1844.0,
+          "current": 1800.0
         },
         "change": {
-          "previous": 23.0,
-          "current": 12.0
+          "previous": 12.0,
+          "current": 44.0
         },
         "change_pct": {
-          "previous": 1.25,
-          "current": -0.65
+          "previous": -0.65,
+          "current": -2.39
         },
         "market_cap_m": {
-          "previous": 5047.41,
-          "current": 5110.74
+          "previous": 5110.74,
+          "current": 5077.88
         }
       }
     },
@@ -1050,20 +1058,20 @@
       "name": "Ig Group Holdings Plc ORD 0.005P",
       "fields": {
         "price": {
-          "previous": 970.0,
-          "current": 976.0
+          "previous": 976.0,
+          "current": 938.0
         },
         "change": {
-          "previous": 10.0,
-          "current": 6.0
+          "previous": 6.0,
+          "current": 38.0
         },
         "change_pct": {
-          "previous": 1.04,
-          "current": 0.62
+          "previous": 0.62,
+          "current": -3.89
         },
         "market_cap_m": {
-          "previous": 3235.54,
-          "current": 3269.25
+          "previous": 3269.25,
+          "current": 3289.47
         }
       }
     },
@@ -1072,20 +1080,20 @@
       "name": "Intercontinental Hotels Group Plc ORD 20 340/399P",
       "fields": {
         "price": {
-          "previous": 177.55,
-          "current": 177.3
+          "previous": 177.3,
+          "current": 180.5
         },
         "change": {
-          "previous": 2.25,
-          "current": 0.25
+          "previous": 0.25,
+          "current": 3.2
         },
         "change_pct": {
-          "previous": 1.28,
-          "current": -0.14
+          "previous": -0.14,
+          "current": 1.8
         },
         "market_cap_m": {
-          "previous": 19625.62,
-          "current": 19911.11
+          "previous": 19911.11,
+          "current": 19883.36
         }
       }
     },
@@ -1094,20 +1102,20 @@
       "name": "3i Group Plc ORD 73 19/22P",
       "fields": {
         "price": {
-          "previous": 2721.0,
-          "current": 2704.0
+          "previous": 2704.0,
+          "current": 2697.0
         },
         "change": {
-          "previous": 58.0,
-          "current": 17.0
+          "previous": 17.0,
+          "current": 7.0
         },
         "change_pct": {
-          "previous": -2.09,
-          "current": -0.62
+          "previous": -0.62,
+          "current": -0.26
         },
         "market_cap_m": {
-          "previous": 28263.65,
-          "current": 27674.33
+          "previous": 27674.33,
+          "current": 27501.43
         }
       }
     },
@@ -1116,20 +1124,20 @@
       "name": "Imperial Brands Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 3575.0,
-          "current": 3600.0
+          "previous": 3600.0,
+          "current": 3544.0
         },
         "change": {
-          "previous": 16.0,
-          "current": 25.0
+          "previous": 25.0,
+          "current": 56.0
         },
         "change_pct": {
-          "previous": 0.45,
-          "current": 0.7
+          "previous": 0.7,
+          "current": -1.56
         },
         "market_cap_m": {
-          "previous": 26733.04,
-          "current": 26853.23
+          "previous": 26853.23,
+          "current": 27041.01
         }
       }
     },
@@ -1138,20 +1146,20 @@
       "name": "Imi Plc ORD 28 4/7P",
       "fields": {
         "price": {
-          "previous": 2900.0,
-          "current": 2916.0
+          "previous": 2916.0,
+          "current": 2958.0
         },
         "change": {
-          "previous": 44.0,
-          "current": 16.0
+          "previous": 16.0,
+          "current": 42.0
         },
         "change_pct": {
-          "previous": 1.54,
-          "current": 0.55
+          "previous": 0.55,
+          "current": 1.44
         },
         "market_cap_m": {
-          "previous": 6598.78,
-          "current": 6700.44
+          "previous": 6700.44,
+          "current": 6741.85
         }
       }
     },
@@ -1160,20 +1168,20 @@
       "name": "Informa Plc ORD 0.1P",
       "fields": {
         "price": {
-          "previous": 868.0,
-          "current": 878.4
+          "previous": 878.4,
+          "current": 889.6
         },
         "change": {
-          "previous": 23.6,
-          "current": 10.4
+          "previous": 10.4,
+          "current": 11.2
         },
         "change_pct": {
-          "previous": 2.79,
-          "current": 1.2
+          "previous": 1.2,
+          "current": 1.27
         },
         "market_cap_m": {
-          "previous": 11537.16,
-          "current": 11859.61
+          "previous": 11859.61,
+          "current": 12001.7
         }
       }
     },
@@ -1182,20 +1190,20 @@
       "name": "Investec Plc ORD GBP0.0002",
       "fields": {
         "price": {
-          "previous": 579.0,
-          "current": 583.0
+          "previous": 583.0,
+          "current": 580.0
         },
         "change": {
-          "previous": 9.5,
-          "current": 4.0
+          "previous": 4.0,
+          "current": 3.0
         },
         "change_pct": {
-          "previous": 1.67,
-          "current": 0.69
+          "previous": 0.69,
+          "current": -0.52
         },
         "market_cap_m": {
-          "previous": 5221.06,
-          "current": 5302.49
+          "previous": 5302.49,
+          "current": 5343.57
         }
       }
     },
@@ -1204,20 +1212,20 @@
       "name": "Ithaca Energy Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 245.6,
-          "current": 248.4
+          "previous": 248.4,
+          "current": 241.0
         },
         "change": {
-          "previous": 4.2,
-          "current": 2.8
+          "previous": 2.8,
+          "current": 7.4
         },
         "change_pct": {
-          "previous": 1.74,
-          "current": 1.14
+          "previous": 1.14,
+          "current": -2.98
         },
         "market_cap_m": {
-          "previous": 3992.11,
-          "current": 4061.57
+          "previous": 4061.57,
+          "current": 4107.87
         }
       }
     },
@@ -1226,16 +1234,20 @@
       "name": "Intertek Group Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 5905.0,
-          "current": 5920.0
+          "previous": 5920.0,
+          "current": 5910.0
         },
         "change": {
-          "previous": null,
-          "current": 15.0
+          "previous": 15.0,
+          "current": 10.0
         },
         "change_pct": {
-          "previous": null,
-          "current": 0.25
+          "previous": 0.25,
+          "current": -0.17
+        },
+        "market_cap_m": {
+          "previous": 9089.67,
+          "current": 9112.76
         }
       }
     },
@@ -1244,20 +1256,20 @@
       "name": "Jd Sports Fashion Plc ORD 0.05P",
       "fields": {
         "price": {
-          "previous": 84.34,
-          "current": 85.1
+          "previous": 85.1,
+          "current": 83.2
         },
         "change": {
-          "previous": 0.24,
-          "current": 0.76
+          "previous": 0.76,
+          "current": 1.9
         },
         "change_pct": {
-          "previous": -0.28,
-          "current": 0.9
+          "previous": 0.9,
+          "current": -2.23
         },
         "market_cap_m": {
-          "previous": 3968.35,
-          "current": 3957.09
+          "previous": 3957.09,
+          "current": 3992.74
         }
       }
     },
@@ -1266,20 +1278,20 @@
       "name": "Kingfisher Plc ORD 15 5/7P",
       "fields": {
         "price": {
-          "previous": 368.1,
-          "current": 365.2
+          "previous": 365.2,
+          "current": 368.5
         },
         "change": {
-          "previous": 0.4,
-          "current": 2.9
+          "previous": 2.9,
+          "current": 3.3
         },
         "change_pct": {
-          "previous": 0.11,
-          "current": -0.79
+          "previous": -0.79,
+          "current": 0.9
         },
         "market_cap_m": {
-          "previous": 6010.08,
-          "current": 6016.13
+          "previous": 6016.13,
+          "current": 5968.74
         }
       }
     },
@@ -1288,20 +1300,20 @@
       "name": "Land Securities Group Plc ORD 10 2/3P",
       "fields": {
         "price": {
-          "previous": 679.0,
-          "current": 676.5
+          "previous": 676.5,
+          "current": 686.0
         },
         "change": {
-          "previous": 8.0,
-          "current": 2.5
+          "previous": 2.5,
+          "current": 9.5
         },
         "change_pct": {
-          "previous": -1.16,
-          "current": -0.37
+          "previous": -0.37,
+          "current": 1.4
         },
         "market_cap_m": {
-          "previous": 5691.8,
-          "current": 5625.52
+          "previous": 5625.52,
+          "current": 5604.81
         }
       }
     },
@@ -1310,20 +1322,20 @@
       "name": "Legal & General Group Plc ORD 2 1/2P",
       "fields": {
         "price": {
-          "previous": 299.9,
-          "current": 302.9
+          "previous": 302.9,
+          "current": 299.0
         },
         "change": {
-          "previous": 0.3,
-          "current": 3.0
+          "previous": 3.0,
+          "current": 3.9
         },
         "change_pct": {
-          "previous": 0.1,
-          "current": 1.0
+          "previous": 1.0,
+          "current": -1.29
         },
         "market_cap_m": {
-          "previous": 16067.18,
-          "current": 16045.98
+          "previous": 16045.98,
+          "current": 16206.5
         }
       }
     },
@@ -1332,20 +1344,20 @@
       "name": "Lloyds Banking Group Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 96.04,
-          "current": 95.42
+          "previous": 95.42,
+          "current": 95.0
         },
         "change": {
-          "previous": 0.02,
-          "current": 0.62
+          "previous": 0.62,
+          "current": 0.42
         },
         "change_pct": {
-          "previous": -0.02,
-          "current": -0.65
+          "previous": -0.65,
+          "current": -0.44
         },
         "market_cap_m": {
-          "previous": 54659.44,
-          "current": 54582.17
+          "previous": 54582.17,
+          "current": 54190.46
         }
       }
     },
@@ -1354,16 +1366,20 @@
       "name": "Londonmetric Property Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 185.8,
-          "current": 186.6
+          "previous": 186.6,
+          "current": 184.9
         },
         "change": {
-          "previous": null,
-          "current": 0.8
+          "previous": 0.8,
+          "current": 1.7
         },
         "change_pct": {
-          "previous": null,
-          "current": 0.43
+          "previous": 0.43,
+          "current": -0.91
+        },
+        "market_cap_m": {
+          "previous": 4550.21,
+          "current": 4569.8
         }
       }
     },
@@ -1372,20 +1388,20 @@
       "name": "London Stock Exchange Group Plc ORD SHS 6 79/86P",
       "fields": {
         "price": {
-          "previous": 10540.0,
-          "current": 10660.0
+          "previous": 10660.0,
+          "current": 10325.0
         },
         "change": {
-          "previous": 10.0,
-          "current": 120.0
+          "previous": 120.0,
+          "current": 335.0
         },
         "change_pct": {
-          "previous": 0.1,
-          "current": 1.14
+          "previous": 1.14,
+          "current": -3.14
         },
         "market_cap_m": {
-          "previous": 50364.75,
-          "current": 50412.58
+          "previous": 50412.58,
+          "current": 50976.36
         }
       }
     },
@@ -1394,20 +1410,20 @@
       "name": "Marks And Spencer Group Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 437.6,
-          "current": 437.7
+          "previous": 437.7,
+          "current": 443.2
         },
         "change": {
-          "previous": 6.7,
-          "current": 0.1
+          "previous": 0.1,
+          "current": 5.5
         },
         "change_pct": {
-          "previous": 1.55,
-          "current": 0.02
+          "previous": 0.02,
+          "current": 1.26
         },
         "market_cap_m": {
-          "previous": 8965.35,
-          "current": 9104.75
+          "previous": 9104.75,
+          "current": 9107.07
         }
       }
     },
@@ -1416,20 +1432,20 @@
       "name": "M&g Plc ORD £0.05",
       "fields": {
         "price": {
-          "previous": 322.2,
-          "current": 324.1
+          "previous": 324.1,
+          "current": 326.9
         },
         "change": {
-          "previous": 0.2,
-          "current": 1.9
+          "previous": 1.9,
+          "current": 2.8
         },
         "change_pct": {
-          "previous": 0.06,
-          "current": 0.59
+          "previous": 0.59,
+          "current": 0.86
         },
         "market_cap_m": {
-          "previous": 7760.63,
-          "current": 7765.45
+          "previous": 7765.45,
+          "current": 7823.4
         }
       }
     },
@@ -1438,20 +1454,20 @@
       "name": "Melrose Industries Plc ORD GBP0.001",
       "fields": {
         "price": {
-          "previous": 502.2,
-          "current": 515.0
+          "previous": 515.0,
+          "current": 526.8
         },
         "change": {
-          "previous": 6.1,
-          "current": 12.8
+          "previous": 12.8,
+          "current": 11.8
         },
         "change_pct": {
-          "previous": 1.23,
-          "current": 2.55
+          "previous": 2.55,
+          "current": 2.29
         },
         "market_cap_m": {
-          "previous": 6181.89,
-          "current": 6257.9
+          "previous": 6257.9,
+          "current": 6417.4
         }
       }
     },
@@ -1460,20 +1476,20 @@
       "name": "Metlen Energy & Metals Plc ORD EUR1.00",
       "fields": {
         "price": {
-          "previous": 42.26,
-          "current": 43.0
+          "previous": 43.0,
+          "current": 42.84
         },
         "change": {
-          "previous": 0.1,
-          "current": 0.74
+          "previous": 0.74,
+          "current": 0.16
         },
         "change_pct": {
-          "previous": 0.24,
-          "current": 1.75
+          "previous": 1.75,
+          "current": -0.37
         },
         "market_cap_m": {
-          "previous": 4998.63,
-          "current": 5008.05
+          "previous": 5008.05,
+          "current": 5088.31
         }
       }
     },
@@ -1482,20 +1498,20 @@
       "name": "National Grid Plc ORD 12 204/473P",
       "fields": {
         "price": {
-          "previous": 1247.5,
-          "current": 1262.5
+          "previous": 1262.5,
+          "current": 1270.5
         },
         "change": {
-          "previous": 5.0,
-          "current": 15.0
+          "previous": 15.0,
+          "current": 8.0
         },
         "change_pct": {
-          "previous": -0.4,
-          "current": 1.2
+          "previous": 1.2,
+          "current": 0.63
         },
         "market_cap_m": {
-          "previous": 62962.75,
-          "current": 62711.4
+          "previous": 62711.4,
+          "current": 63465.66
         }
       }
     },
@@ -1504,16 +1520,20 @@
       "name": "Natwest Group Plc ORD 107.69P",
       "fields": {
         "price": {
-          "previous": 596.8,
-          "current": 596.6
+          "previous": 596.6,
+          "current": 582.8
         },
         "change": {
-          "previous": null,
-          "current": 0.2
+          "previous": 0.2,
+          "current": 13.8
         },
         "change_pct": {
-          "previous": null,
-          "current": -0.03
+          "previous": -0.03,
+          "current": -2.31
+        },
+        "market_cap_m": {
+          "previous": 47151.95,
+          "current": 47136.15
         }
       }
     },
@@ -1522,20 +1542,20 @@
       "name": "Next Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 15985.0,
-          "current": 15915.0
+          "previous": 15915.0,
+          "current": 15750.0
         },
         "change": {
-          "previous": 125.0,
-          "current": 70.0
+          "previous": 70.0,
+          "current": 165.0
         },
         "change_pct": {
-          "previous": 0.79,
-          "current": -0.44
+          "previous": -0.44,
+          "current": -1.04
         },
         "market_cap_m": {
-          "previous": 18977.57,
-          "current": 19127.14
+          "previous": 19127.14,
+          "current": 19043.38
         }
       }
     },
@@ -1544,20 +1564,20 @@
       "name": "Polar Capital Technology Trust Plc ORD 2.5P",
       "fields": {
         "price": {
-          "previous": 571.0,
-          "current": 567.5
+          "previous": 567.5,
+          "current": 588.0
         },
         "change": {
-          "previous": 14.5,
-          "current": 3.5
+          "previous": 3.5,
+          "current": 20.5
         },
         "change_pct": {
-          "previous": 2.61,
-          "current": -0.61
+          "previous": -0.61,
+          "current": 3.61
         },
         "market_cap_m": {
-          "previous": 6116.52,
-          "current": 6275.89
+          "previous": 6275.89,
+          "current": 6237.42
         }
       }
     },
@@ -1566,20 +1586,20 @@
       "name": "Prudential Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 974.4,
-          "current": 976.2
+          "previous": 976.2,
+          "current": 965.0
         },
         "change": {
-          "previous": 12.0,
-          "current": 1.8
+          "previous": 1.8,
+          "current": 11.2
         },
         "change_pct": {
-          "previous": 1.25,
-          "current": 0.18
+          "previous": 0.18,
+          "current": -1.15
         },
         "market_cap_m": {
-          "previous": 23572.78,
-          "current": 23866.71
+          "previous": 23866.71,
+          "current": 23914.87
         }
       }
     },
@@ -1588,20 +1608,20 @@
       "name": "Pershing Square Holdings Ltd ORD NPV",
       "fields": {
         "price": {
-          "previous": 4002.0,
-          "current": 4042.0
+          "previous": 4042.0,
+          "current": 4014.0
         },
         "change": {
-          "previous": 28.0,
-          "current": 40.0
+          "previous": 40.0,
+          "current": 28.0
         },
         "change_pct": {
-          "previous": 0.7,
-          "current": 1.0
+          "previous": 1.0,
+          "current": -0.69
         },
         "market_cap_m": {
-          "previous": 6835.02,
-          "current": 6883.18
+          "previous": 6883.18,
+          "current": 6950.8
         }
       }
     },
@@ -1610,20 +1630,20 @@
       "name": "Pearson Plc ORD 25P",
       "fields": {
         "price": {
-          "previous": 1274.5,
-          "current": 1273.0
+          "previous": 1273.0,
+          "current": 1267.0
         },
         "change": {
-          "previous": 12.0,
-          "current": 1.5
+          "previous": 1.5,
+          "current": 6.0
         },
         "change_pct": {
-          "previous": -0.93,
-          "current": -0.12
+          "previous": -0.12,
+          "current": -0.47
         },
         "market_cap_m": {
-          "previous": 7742.36,
-          "current": 7670.14
+          "previous": 7670.14,
+          "current": 7661.32
         }
       }
     },
@@ -1632,20 +1652,20 @@
       "name": "Relx Plc ORD 14 51/116P",
       "fields": {
         "price": {
-          "previous": 3071.0,
-          "current": 3137.0
+          "previous": 3137.0,
+          "current": 3086.0
         },
         "change": {
-          "previous": 3.0,
-          "current": 66.0
+          "previous": 66.0,
+          "current": 51.0
         },
         "change_pct": {
-          "previous": 0.1,
-          "current": 2.15
+          "previous": 2.15,
+          "current": -1.63
         },
         "market_cap_m": {
-          "previous": 53325.46,
-          "current": 53377.61
+          "previous": 53377.61,
+          "current": 54528.93
         }
       }
     },
@@ -1654,20 +1674,20 @@
       "name": "Rio Tinto Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 5963.0,
-          "current": 6034.0
+          "previous": 6034.0,
+          "current": 6178.0
         },
         "change": {
-          "previous": 69.0,
-          "current": 71.0
+          "previous": 71.0,
+          "current": 144.0
         },
         "change_pct": {
-          "previous": 1.17,
-          "current": 1.19
+          "previous": 1.19,
+          "current": 2.39
         },
         "market_cap_m": {
-          "previous": 101782.81,
-          "current": 102824.7
+          "previous": 102824.7,
+          "current": 103999.29
         }
       }
     },
@@ -1676,20 +1696,20 @@
       "name": "Reckitt Benckiser Group Plc ORD 10 5/12P",
       "fields": {
         "price": {
-          "previous": 5734.0,
-          "current": 5794.0
+          "previous": 5794.0,
+          "current": 5688.0
         },
         "change": {
-          "previous": 8.0,
-          "current": 60.0
+          "previous": 60.0,
+          "current": 106.0
         },
         "change_pct": {
-          "previous": 0.14,
-          "current": 1.05
+          "previous": 1.05,
+          "current": -1.83
         },
         "market_cap_m": {
-          "previous": 36231.98,
-          "current": 36282.6
+          "previous": 36282.6,
+          "current": 36663.36
         }
       }
     },
@@ -1698,20 +1718,20 @@
       "name": "Rolls-royce Holdings Plc ORD SHS 20P",
       "fields": {
         "price": {
-          "previous": 1344.8,
-          "current": 1374.8
+          "previous": 1374.8,
+          "current": 1422.2
         },
         "change": {
-          "previous": 24.4,
-          "current": 30.0
+          "previous": 30.0,
+          "current": 47.4
         },
         "change_pct": {
-          "previous": 1.85,
-          "current": 2.23
+          "previous": 2.23,
+          "current": 3.45
         },
         "market_cap_m": {
-          "previous": 108787.56,
-          "current": 110797.87
+          "previous": 110797.87,
+          "current": 113139.56
         }
       }
     },
@@ -1720,20 +1740,20 @@
       "name": "Rentokil Initial Plc ORD 1P",
       "fields": {
         "price": {
-          "previous": 382.0,
-          "current": 383.5
+          "previous": 383.5,
+          "current": 384.4
         },
         "change": {
-          "previous": 1.2,
-          "current": 1.5
+          "previous": 1.5,
+          "current": 0.9
         },
         "change_pct": {
-          "previous": 0.32,
-          "current": 0.39
+          "previous": 0.39,
+          "current": 0.23
         },
         "market_cap_m": {
-          "previous": 9587.53,
-          "current": 9617.74
+          "previous": 9617.74,
+          "current": 9646.7
         }
       }
     },
@@ -1742,20 +1762,20 @@
       "name": "Sainsbury (j) Plc ORD 28 4/7P",
       "fields": {
         "price": {
-          "previous": 336.0,
-          "current": 339.4
+          "previous": 339.4,
+          "current": 334.4
         },
         "change": {
-          "previous": 3.1,
-          "current": 3.4
+          "previous": 3.4,
+          "current": 5.0
         },
         "change_pct": {
-          "previous": 0.93,
-          "current": 1.01
+          "previous": 1.01,
+          "current": -1.47
         },
         "market_cap_m": {
-          "previous": 7346.02,
-          "current": 7414.43
+          "previous": 7414.43,
+          "current": 7486.71
         }
       }
     },
@@ -1764,20 +1784,20 @@
       "name": "Standard Life Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 868.5,
-          "current": 887.0
+          "previous": 887.0,
+          "current": 873.5
         },
         "change": {
-          "previous": 14.5,
-          "current": 18.5
+          "previous": 18.5,
+          "current": 13.5
         },
         "change_pct": {
-          "previous": -1.64,
-          "current": 2.13
+          "previous": 2.13,
+          "current": -1.52
         },
         "market_cap_m": {
-          "previous": 8891.44,
-          "current": 8745.43
+          "previous": 8745.43,
+          "current": 8932.05
         }
       }
     },
@@ -1786,20 +1806,20 @@
       "name": "The Sage Group Plc ORD 1 4/77P",
       "fields": {
         "price": {
-          "previous": 1144.5,
-          "current": 1133.0
+          "previous": 1133.0,
+          "current": 1124.0
         },
         "change": {
-          "previous": 4.5,
-          "current": 11.5
+          "previous": 11.5,
+          "current": 9.0
         },
         "change_pct": {
-          "previous": -0.39,
-          "current": -1.0
+          "previous": -1.0,
+          "current": -0.79
         },
         "market_cap_m": {
-          "previous": 10405.69,
-          "current": 10365.39
+          "previous": 10365.39,
+          "current": 10261.23
         }
       }
     },
@@ -1808,20 +1828,20 @@
       "name": "Segro Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 921.6,
-          "current": 930.8
+          "previous": 930.8,
+          "current": 925.4
         },
         "change": {
-          "previous": 1.6,
-          "current": 9.2
+          "previous": 9.2,
+          "current": 5.4
         },
         "change_pct": {
-          "previous": 0.17,
-          "current": 1.0
+          "previous": 1.0,
+          "current": -0.58
         },
         "market_cap_m": {
-          "previous": 12457.97,
-          "current": 12479.63
+          "previous": 12479.63,
+          "current": 12604.21
         }
       }
     },
@@ -1830,20 +1850,20 @@
       "name": "Shell Plc ORD EUR0.07",
       "fields": {
         "price": {
-          "previous": 3738.0,
-          "current": 3813.5
+          "previous": 3813.5,
+          "current": 3767.0
         },
         "change": {
-          "previous": 46.5,
-          "current": 75.5
+          "previous": 75.5,
+          "current": 46.5
         },
         "change_pct": {
-          "previous": 1.26,
-          "current": 2.02
+          "previous": 2.02,
+          "current": -1.22
         },
         "market_cap_m": {
-          "previous": 209012.85,
-          "current": 211568.7
+          "previous": 211568.7,
+          "current": 215752.58
         }
       }
     },
@@ -1852,20 +1872,20 @@
       "name": "Smiths Group Plc ORD 37.5P",
       "fields": {
         "price": {
-          "previous": 2682.0,
-          "current": 2731.0
+          "previous": 2731.0,
+          "current": 2792.0
         },
         "change": {
-          "previous": 54.0,
-          "current": 49.0
+          "previous": 49.0,
+          "current": 61.0
         },
         "change_pct": {
-          "previous": 2.06,
-          "current": 1.83
+          "previous": 1.83,
+          "current": 2.23
         },
         "market_cap_m": {
-          "previous": 7104.86,
-          "current": 7250.85
+          "previous": 7250.85,
+          "current": 7345.77
         }
       }
     },
@@ -1873,17 +1893,17 @@
       "entity_key": "SMT:LN",
       "name": "Scottish Mortgage Investment Trust Plc ORD 5P",
       "fields": {
+        "price": {
+          "previous": 1517.0,
+          "current": 1536.0
+        },
         "change": {
-          "previous": 25.0,
-          "current": null
+          "previous": null,
+          "current": 19.0
         },
         "change_pct": {
-          "previous": 1.68,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 15259.88,
-          "current": 15500.4
+          "previous": null,
+          "current": 1.25
         }
       }
     },
@@ -1892,16 +1912,20 @@
       "name": "Smith & Nephew Plc ORD USD0.20",
       "fields": {
         "price": {
-          "previous": 1180.0,
-          "current": 1190.5
+          "previous": 1190.5,
+          "current": 1178.0
+        },
+        "change": {
+          "previous": 10.5,
+          "current": 12.5
         },
         "change_pct": {
-          "previous": -0.88,
-          "current": 0.89
+          "previous": 0.89,
+          "current": -1.05
         },
         "market_cap_m": {
-          "previous": 9915.37,
-          "current": 9827.92
+          "previous": 9827.92,
+          "current": 9913.05
         }
       }
     },
@@ -1910,20 +1934,20 @@
       "name": "Spirax Group Plc ORD 26 12/13P",
       "fields": {
         "price": {
-          "previous": 7750.0,
-          "current": 7680.0
+          "previous": 7680.0,
+          "current": 7810.0
         },
         "change": {
-          "previous": 25.0,
-          "current": 70.0
+          "previous": 70.0,
+          "current": 130.0
         },
         "change_pct": {
-          "previous": 0.32,
-          "current": -0.9
+          "previous": -0.9,
+          "current": 1.69
         },
         "market_cap_m": {
-          "previous": 5703.06,
-          "current": 5721.52
+          "previous": 5721.52,
+          "current": 5669.84
         }
       }
     },
@@ -1932,20 +1956,20 @@
       "name": "Sse Plc ORD 50P",
       "fields": {
         "price": {
-          "previous": 2683.0,
-          "current": 2719.0
+          "previous": 2719.0,
+          "current": 2750.0
         },
         "change": {
-          "previous": 57.0,
-          "current": 36.0
+          "previous": 36.0,
+          "current": 31.0
         },
         "change_pct": {
-          "previous": 2.17,
-          "current": 1.34
+          "previous": 1.34,
+          "current": 1.14
         },
         "market_cap_m": {
-          "previous": 32010.18,
-          "current": 32705.0
+          "previous": 32705.0,
+          "current": 33143.83
         }
       }
     },
@@ -1954,20 +1978,20 @@
       "name": "Standard Chartered Plc ORD USD0.50",
       "fields": {
         "price": {
-          "previous": 1979.0,
-          "current": 2027.0
+          "previous": 2027.0,
+          "current": 2002.0
         },
         "change": {
-          "previous": 40.5,
-          "current": 48.0
+          "previous": 48.0,
+          "current": 25.0
         },
         "change_pct": {
-          "previous": 2.09,
-          "current": 2.42
+          "previous": 2.42,
+          "current": -1.23
         },
         "market_cap_m": {
-          "previous": 41840.79,
-          "current": 42714.95
+          "previous": 42714.95,
+          "current": 43742.13
         }
       }
     },
@@ -1976,20 +2000,20 @@
       "name": "St. James's Place Plc ORD 15P",
       "fields": {
         "price": {
-          "previous": 1035.0,
-          "current": 1047.0
+          "previous": 1047.0,
+          "current": 1039.5
         },
         "change": {
-          "previous": 23.0,
-          "current": 12.0
+          "previous": 12.0,
+          "current": 7.5
         },
         "change_pct": {
-          "previous": -2.17,
-          "current": 1.16
+          "previous": 1.16,
+          "current": -0.72
         },
         "market_cap_m": {
-          "previous": 5357.25,
-          "current": 5240.78
+          "previous": 5240.78,
+          "current": 5301.57
         }
       }
     },
@@ -1998,20 +2022,20 @@
       "name": "Severn Trent Plc ORD 97 17/19P",
       "fields": {
         "price": {
-          "previous": 3298.0,
-          "current": 3322.0
+          "previous": 3322.0,
+          "current": 3334.0
         },
         "change": {
-          "previous": 16.0,
-          "current": 24.0
+          "previous": 24.0,
+          "current": 12.0
         },
         "change_pct": {
-          "previous": 0.49,
-          "current": 0.73
+          "previous": 0.73,
+          "current": 0.36
         },
         "market_cap_m": {
-          "previous": 9914.96,
-          "current": 9963.29
+          "previous": 9963.29,
+          "current": 10036.23
         }
       }
     },
@@ -2020,20 +2044,20 @@
       "name": "Tesco Plc ORD 6 1/3P",
       "fields": {
         "price": {
-          "previous": 537.8,
-          "current": 543.8
+          "previous": 543.8,
+          "current": 539.6
         },
         "change": {
-          "previous": 2.8,
-          "current": 6.0
+          "previous": 6.0,
+          "current": 4.2
         },
         "change_pct": {
-          "previous": 0.52,
-          "current": 1.12
+          "previous": 1.12,
+          "current": -0.77
         },
         "market_cap_m": {
-          "previous": 33320.6,
-          "current": 33494.99
+          "previous": 33494.99,
+          "current": 33868.68
         }
       }
     },
@@ -2042,20 +2066,20 @@
       "name": "Unilever Plc ORD 3.5P",
       "fields": {
         "price": {
-          "previous": 4975.5,
-          "current": 5039.0
+          "previous": 5039.0,
+          "current": 5032.0
         },
         "change": {
-          "previous": 1.0,
-          "current": 63.5
+          "previous": 63.5,
+          "current": 7.0
         },
         "change_pct": {
-          "previous": -0.02,
-          "current": 1.28
+          "previous": 1.28,
+          "current": -0.14
         },
         "market_cap_m": {
-          "previous": 107210.2,
-          "current": 107188.65
+          "previous": 107188.65,
+          "current": 108556.69
         }
       }
     },
@@ -2064,20 +2088,20 @@
       "name": "United Utilities Group Plc ORD 5P",
       "fields": {
         "price": {
-          "previous": 1585.0,
-          "current": 1604.0
+          "previous": 1604.0,
+          "current": 1602.0
         },
         "change": {
-          "previous": 4.0,
-          "current": 19.0
+          "previous": 19.0,
+          "current": 2.0
         },
         "change_pct": {
-          "previous": 0.25,
-          "current": 1.2
+          "previous": 1.2,
+          "current": -0.12
         },
         "market_cap_m": {
-          "previous": 11744.68,
-          "current": 11774.39
+          "previous": 11774.39,
+          "current": 11915.54
         }
       }
     },
@@ -2086,20 +2110,20 @@
       "name": "Vodafone Group Plc ORD USD0.20 20/21",
       "fields": {
         "price": {
-          "previous": 105.95,
-          "current": 108.15
+          "previous": 108.15,
+          "current": 105.45
         },
         "change": {
-          "previous": 1.65,
-          "current": 2.2
+          "previous": 2.2,
+          "current": 2.7
         },
         "change_pct": {
-          "previous": 1.58,
-          "current": 2.08
+          "previous": 2.08,
+          "current": -2.5
         },
         "market_cap_m": {
-          "previous": 24164.89,
-          "current": 24547.17
+          "previous": 24547.17,
+          "current": 25059.08
         }
       }
     },
@@ -2108,20 +2132,20 @@
       "name": "Weir Plc ORD 12.5P",
       "fields": {
         "price": {
-          "previous": 2214.0,
-          "current": 2280.0
+          "previous": 2280.0,
+          "current": 2322.0
         },
         "change": {
-          "previous": 24.0,
-          "current": 66.0
+          "previous": 66.0,
+          "current": 42.0
         },
         "change_pct": {
-          "previous": 1.1,
-          "current": 2.98
+          "previous": 2.98,
+          "current": 1.84
         },
         "market_cap_m": {
-          "previous": 5685.5,
-          "current": 5747.81
+          "previous": 5747.81,
+          "current": 5919.15
         }
       }
     },
@@ -2130,20 +2154,20 @@
       "name": "Wpp Plc ORD 10P",
       "fields": {
         "price": {
-          "previous": 397.1,
-          "current": 407.9
+          "previous": 407.9,
+          "current": 400.2
         },
         "change": {
-          "previous": 0.3,
-          "current": 10.8
+          "previous": 10.8,
+          "current": 7.7
         },
         "change_pct": {
-          "previous": -0.07,
-          "current": 2.72
+          "previous": 2.72,
+          "current": -1.89
         },
         "market_cap_m": {
-          "previous": 4287.16,
-          "current": 4283.93
+          "previous": 4283.93,
+          "current": 4400.45
         }
       }
     },
@@ -2152,16 +2176,20 @@
       "name": "Whitbread Plc ORD 76 122/153P",
       "fields": {
         "price": {
-          "previous": 2771.0,
-          "current": 2732.0
+          "previous": 2732.0,
+          "current": 2748.0
         },
         "change": {
-          "previous": null,
-          "current": 39.0
+          "previous": 39.0,
+          "current": 16.0
         },
         "change_pct": {
-          "previous": null,
-          "current": -1.41
+          "previous": -1.41,
+          "current": 0.59
+        },
+        "market_cap_m": {
+          "previous": 4648.12,
+          "current": 4582.7
         }
       }
     }
