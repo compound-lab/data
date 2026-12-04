@@ -1,0 +1,117 @@
+{
+  "dataset": "index_breadth",
+  "kind": "raw",
+  "as_of_date": "2026-12-04",
+  "as_of_utc": "2026-12-04T11:15:15.372Z",
+  "raw": {
+    "ts": "2026-12-04T11:15:15.372Z",
+    "dateUK": "2026-12-04",
+    "rows": [
+      {
+        "Index": "CAC 40",
+        "Source": "Euronext",
+        "Total": 40,
+        "Up": 22,
+        "Down": 17,
+        "Unchanged": 1,
+        "Unknown": 0,
+        "InputFile": "cac40-constituents-261204.json",
+        "Timestamp": "2026-12-04T11:15:15.372Z",
+        "DateUK": "2026-12-04"
+      },
+      {
+        "Index": "DAX",
+        "Source": "Yahoo Finance (fallback)",
+        "Total": 40,
+        "Up": 28,
+        "Down": 12,
+        "Unchanged": 0,
+        "Unknown": 0,
+        "InputFile": "dax-constituents-261204.json",
+        "Timestamp": "2026-12-04T11:15:15.372Z",
+        "DateUK": "2026-12-04"
+      },
+      {
+        "Index": "FTSE 100",
+        "Source": "LSE",
+        "Total": 100,
+        "Up": 63,
+        "Down": 34,
+        "Unchanged": 0,
+        "Unknown": 3,
+        "InputFile": "ftse100-lse-constituents-261204.json",
+        "Timestamp": "2026-12-04T11:15:15.372Z",
+        "DateUK": "2026-12-04"
+      },
+      {
+        "Index": "IBEX 35",
+        "Source": "BME Exchange",
+        "Total": 35,
+        "Up": 19,
+        "Down": 16,
+        "Unchanged": 0,
+        "Unknown": 0,
+        "InputFile": "ibex35-constituents-261204.json",
+        "Timestamp": "2026-12-04T11:15:15.372Z",
+        "DateUK": "2026-12-04"
+      }
+    ],
+    "errors": [
+      {
+        "index": "S&P 500",
+        "source": "Barchart (Download)",
+        "prefix": "sp500-barchart-download-components-",
+        "changeField": "percentChange",
+        "kind": "constituents",
+        "exts": [
+          ".json"
+        ],
+        "symbolField": "symbol",
+        "excludeSymbols": [
+          "NWSA",
+          "FOXA",
+          "GOOGL"
+        ],
+        "error": "missing input file",
+        "lookedIn": "/home/henry/mission-control/daily/2026-12-04"
+      },
+      {
+        "index": "Nasdaq",
+        "source": "TradingView (tvDatafeed)",
+        "prefix": "nasdaq-breadth-tv-",
+        "changeField": null,
+        "kind": "tvBreadth",
+        "exts": [
+          ".json"
+        ],
+        "error": "missing input file",
+        "lookedIn": "/home/henry/mission-control/daily/2026-12-04"
+      },
+      {
+        "index": "NYSE",
+        "source": "TradingView (tvDatafeed)",
+        "prefix": "nyse-breadth-tv-",
+        "changeField": null,
+        "kind": "tvBreadth",
+        "exts": [
+          ".json"
+        ],
+        "defaultUnchanged": 0,
+        "error": "missing input file",
+        "lookedIn": "/home/henry/mission-control/daily/2026-12-04"
+      },
+      {
+        "index": "TSX",
+        "source": "TradingView (tvDatafeed)",
+        "prefix": "tsx-breadth-tv-",
+        "changeField": null,
+        "kind": "tvBreadth",
+        "exts": [
+          ".json"
+        ],
+        "error": "missing input file",
+        "lookedIn": "/home/henry/mission-control/daily/2026-12-04"
+      }
+    ]
+  }
+}
