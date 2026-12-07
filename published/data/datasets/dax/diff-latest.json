@@ -1,67 +1,17 @@
 {
   "dataset": "dax",
-  "current_date": "2026-12-04",
-  "previous_date": "2026-12-03",
-  "added": [
-    {
-      "dataset": "dax",
-      "as_of_date": "2026-12-04",
-      "as_of_utc": "2026-12-04T19:28:21.208Z",
-      "name": "PAH3.DE",
-      "entity_key": "PAH3:GR",
-      "symbol": "PAH3",
-      "source_ticker": null,
-      "bbg_ticker": "PAH3:GR",
-      "price": null,
-      "change": 0.06999969482421875,
-      "change_pct": null,
-      "currency": null,
-      "weight": null,
-      "market_cap_m": null,
-      "extra": {
-        "change_5d_pct": null,
-        "ytd_pct": null
-      }
-    }
-  ],
-  "removed": [
-    {
-      "dataset": "dax",
-      "as_of_date": "2026-12-03",
-      "as_of_utc": "2026-12-03T17:18:01.545Z",
-      "name": "HOCHTIEF AG",
-      "entity_key": "HOCHTIEF AG",
-      "symbol": null,
-      "source_ticker": null,
-      "bbg_ticker": null,
-      "price": null,
-      "change": null,
-      "change_pct": 1.68,
-      "currency": null,
-      "weight": null,
-      "market_cap_m": 29060.0,
-      "extra": {
-        "change_5d_pct": null,
-        "ytd_pct": null
-      }
-    }
-  ],
+  "current_date": "2026-12-07",
+  "previous_date": "2026-12-04",
+  "added": [],
+  "removed": [],
   "changed": [
     {
       "entity_key": "ADS:GR",
       "name": "ADS.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.45001220703125
-        },
-        "change_pct": {
-          "previous": -0.44,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 32130.000000000004,
-          "current": null
+          "previous": 0.45001220703125,
+          "current": 1.29998779296875
         }
       }
     },
@@ -70,16 +20,8 @@
       "name": "AIR.PA",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -2.0
-        },
-        "change_pct": {
-          "previous": 0.12,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 173000.0,
-          "current": null
+          "previous": -2.0,
+          "current": -2.7700042724609375
         }
       }
     },
@@ -88,16 +30,8 @@
       "name": "ALV.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 3.29998779296875
-        },
-        "change_pct": {
-          "previous": -1.23,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 191000.0,
-          "current": null
+          "previous": 3.29998779296875,
+          "current": 6.29998779296875
         }
       }
     },
@@ -106,16 +40,8 @@
       "name": "BAS.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.09000015258789062
-        },
-        "change_pct": {
-          "previous": -0.68,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 47970.0,
-          "current": null
+          "previous": 0.09000015258789062,
+          "current": 0.7400016784667969
         }
       }
     },
@@ -124,16 +50,8 @@
       "name": "BAYN.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.6599998474121094
-        },
-        "change_pct": {
-          "previous": 0.0,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 58130.0,
-          "current": null
+          "previous": 0.6599998474121094,
+          "current": 0.05999755859375
         }
       }
     },
@@ -142,16 +60,8 @@
       "name": "BEI.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.6999969482421875
-        },
-        "change_pct": {
-          "previous": -0.22,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 19310.0,
-          "current": null
+          "previous": 0.6999969482421875,
+          "current": 0.7600021362304688
         }
       }
     },
@@ -160,16 +70,8 @@
       "name": "BMW.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.8800010681152344
-        },
-        "change_pct": {
-          "previous": -2.21,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 37040.0,
-          "current": null
+          "previous": 0.8800010681152344,
+          "current": 0.5
         }
       }
     },
@@ -178,16 +80,8 @@
       "name": "BNR.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.17999649047851562
-        },
-        "change_pct": {
-          "previous": -0.87,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 8990.0,
-          "current": null
+          "previous": -0.17999649047851562,
+          "current": 0.3400001525878906
         }
       }
     },
@@ -196,16 +90,8 @@
       "name": "CBK.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.6299991607666016
-        },
-        "change_pct": {
-          "previous": -1.5,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 38150.0,
-          "current": null
+          "previous": -0.6299991607666016,
+          "current": -0.39999961853027344
         }
       }
     },
@@ -214,16 +100,8 @@
       "name": "CON.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.1999969482421875
-        },
-        "change_pct": {
-          "previous": 2.82,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 15520.0,
-          "current": null
+          "previous": 0.1999969482421875,
+          "current": 0.04000091552734375
         }
       }
     },
@@ -232,16 +110,8 @@
       "name": "DB1.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 7.899993896484375
-        },
-        "change_pct": {
-          "previous": -3.51,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 62880.0,
-          "current": null
+          "previous": 7.899993896484375,
+          "current": 1.5
         }
       }
     },
@@ -250,16 +120,8 @@
       "name": "DBK.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.5300006866455078
-        },
-        "change_pct": {
-          "previous": -2.45,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 63170.0,
-          "current": null
+          "previous": -0.5300006866455078,
+          "current": 0.2350006103515625
         }
       }
     },
@@ -268,16 +130,8 @@
       "name": "DHL.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.2599983215332031
-        },
-        "change_pct": {
-          "previous": -0.13,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 71590.0,
-          "current": null
+          "previous": 0.2599983215332031,
+          "current": 0.5400009155273438
         }
       }
     },
@@ -286,16 +140,8 @@
       "name": "DTE.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.3299999237060547
-        },
-        "change_pct": {
-          "previous": -1.28,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 141000.0,
-          "current": null
+          "previous": 0.3299999237060547,
+          "current": 0.18000030517578125
         }
       }
     },
@@ -304,16 +150,8 @@
       "name": "DTG.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.24000167846679688
-        },
-        "change_pct": {
-          "previous": 3.53,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 36280.0,
-          "current": null
+          "previous": 0.24000167846679688,
+          "current": -0.3400001525878906
         }
       }
     },
@@ -322,16 +160,8 @@
       "name": "ENR.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -3.3400115966796875
-        },
-        "change_pct": {
-          "previous": 3.7,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 119000.0,
-          "current": null
+          "previous": -3.3400115966796875,
+          "current": -3.8199920654296875
         }
       }
     },
@@ -340,16 +170,8 @@
       "name": "EOAN.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.21000099182128906
-        },
-        "change_pct": {
-          "previous": -0.52,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 54300.0,
-          "current": null
+          "previous": 0.21000099182128906,
+          "current": 0.2199993133544922
         }
       }
     },
@@ -358,16 +180,8 @@
       "name": "FME.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.7999992370605469
-        },
-        "change_pct": {
-          "previous": 0.11,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 10390.0,
-          "current": null
+          "previous": 0.7999992370605469,
+          "current": 0.04000091552734375
         }
       }
     },
@@ -376,16 +190,8 @@
       "name": "FRE.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.9500007629394531
-        },
-        "change_pct": {
-          "previous": 0.25,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 32130.000000000004,
-          "current": null
+          "previous": 0.9500007629394531,
+          "current": -0.11999893188476562
         }
       }
     },
@@ -394,16 +200,8 @@
       "name": "G1A.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.25
-        },
-        "change_pct": {
-          "previous": 1.85,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 12410.0,
-          "current": null
+          "previous": 0.25,
+          "current": -0.09999847412109375
         }
       }
     },
@@ -412,16 +210,8 @@
       "name": "G24.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 2.4499969482421875
-        },
-        "change_pct": {
-          "previous": 1.72,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 6180.0,
-          "current": null
+          "previous": 2.4499969482421875,
+          "current": 1.4499969482421875
         }
       }
     },
@@ -430,16 +220,8 @@
       "name": "HEI.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 4.0
-        },
-        "change_pct": {
-          "previous": 1.12,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 34630.0,
-          "current": null
+          "previous": 4.0,
+          "current": -2.9000091552734375
         }
       }
     },
@@ -448,16 +230,8 @@
       "name": "HEN3.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.29999542236328125
-        },
-        "change_pct": {
-          "previous": -0.16,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 36860.0,
-          "current": null
+          "previous": -0.29999542236328125,
+          "current": 0.04000091552734375
         }
       }
     },
@@ -466,16 +240,8 @@
       "name": "HNR1.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 3.199981689453125
-        },
-        "change_pct": {
-          "previous": -1.36,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 38600.0,
-          "current": null
+          "previous": 3.199981689453125,
+          "current": 5.600006103515625
         }
       }
     },
@@ -484,16 +250,8 @@
       "name": "IFX.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.8300018310546875
-        },
-        "change_pct": {
-          "previous": 4.66,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 64480.00000000001,
-          "current": null
+          "previous": -0.8300018310546875,
+          "current": -1.8600006103515625
         }
       }
     },
@@ -502,16 +260,8 @@
       "name": "MBG.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.24499893188476562
-        },
-        "change_pct": {
-          "previous": -2.51,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 37880.0,
-          "current": null
+          "previous": 0.24499893188476562,
+          "current": 0.2050018310546875
         }
       }
     },
@@ -520,16 +270,8 @@
       "name": "MRK.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 1.600006103515625
-        },
-        "change_pct": {
-          "previous": 0.96,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 73480.0,
-          "current": null
+          "previous": 1.600006103515625,
+          "current": -1.3000030517578125
         }
       }
     },
@@ -538,16 +280,8 @@
       "name": "MTX.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.399993896484375
-        },
-        "change_pct": {
-          "previous": 0.35,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 20060.0,
-          "current": null
+          "previous": 0.399993896484375,
+          "current": 0.100006103515625
         }
       }
     },
@@ -556,16 +290,18 @@
       "name": "MUV2.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 1.4000244140625
-        },
-        "change_pct": {
-          "previous": -2.53,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 78610.0,
-          "current": null
+          "previous": 1.4000244140625,
+          "current": 14.39996337890625
+        }
+      }
+    },
+    {
+      "entity_key": "PAH3:GR",
+      "name": "PAH3.DE",
+      "fields": {
+        "change": {
+          "previous": 0.06999969482421875,
+          "current": 0.10999870300292969
         }
       }
     },
@@ -574,16 +310,8 @@
       "name": "QIA.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.06999969482421875
-        },
-        "change_pct": {
-          "previous": -0.2,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 10120.0,
-          "current": null
+          "previous": 0.06999969482421875,
+          "current": 0.049999237060546875
         }
       }
     },
@@ -592,16 +320,8 @@
       "name": "RHM.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 34.79998779296875
-        },
-        "change_pct": {
-          "previous": -0.48,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 38910.0,
-          "current": null
+          "previous": 34.79998779296875,
+          "current": -17.70001220703125
         }
       }
     },
@@ -610,16 +330,8 @@
       "name": "RWE.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.07999801635742188
-        },
-        "change_pct": {
-          "previous": 0.76,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 46550.0,
-          "current": null
+          "previous": 0.07999801635742188,
+          "current": -0.5400009155273438
         }
       }
     },
@@ -628,16 +340,8 @@
       "name": "SAP.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 5.0399932861328125
-        },
-        "change_pct": {
-          "previous": -1.62,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 237000.0,
-          "current": null
+          "previous": 5.0399932861328125,
+          "current": -0.279998779296875
         }
       }
     },
@@ -646,16 +350,8 @@
       "name": "SHL.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.9500007629394531
-        },
-        "change_pct": {
-          "previous": 0.97,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 52350.0,
-          "current": null
+          "previous": 0.9500007629394531,
+          "current": 0.4099998474121094
         }
       }
     },
@@ -664,16 +360,8 @@
       "name": "SIE.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -1.45001220703125
-        },
-        "change_pct": {
-          "previous": 3.18,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 216000.0,
-          "current": null
+          "previous": -1.45001220703125,
+          "current": -3.899993896484375
         }
       }
     },
@@ -682,16 +370,8 @@
       "name": "SY1.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.5800018310546875
-        },
-        "change_pct": {
-          "previous": 0.39,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 14340.0,
-          "current": null
+          "previous": 0.5800018310546875,
+          "current": 0.660003662109375
         }
       }
     },
@@ -700,16 +380,8 @@
       "name": "VNA.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": 0.12000083923339844
-        },
-        "change_pct": {
-          "previous": 1.24,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 16320.0,
-          "current": null
+          "previous": 0.12000083923339844,
+          "current": 0.21500015258789062
         }
       }
     },
@@ -718,16 +390,8 @@
       "name": "VOW3.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.5999984741210938
-        },
-        "change_pct": {
-          "previous": -2.3,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 35930.0,
-          "current": null
+          "previous": -0.5999984741210938,
+          "current": 0.0800018310546875
         }
       }
     },
@@ -736,25 +400,17 @@
       "name": "ZAL.DE",
       "fields": {
         "change": {
-          "previous": null,
-          "current": -0.48999977111816406
-        },
-        "change_pct": {
-          "previous": -0.59,
-          "current": null
-        },
-        "market_cap_m": {
-          "previous": 7580.0,
-          "current": null
+          "previous": -0.48999977111816406,
+          "current": 0.3099994659423828
         }
       }
     }
   ],
   "summary": {
-    "added_count": 1,
-    "removed_count": 1,
+    "added_count": 0,
+    "removed_count": 0,
     "row_count_delta": 0,
-    "common_count": 39,
-    "changed_count": 39
+    "common_count": 40,
+    "changed_count": 40
   }
 }
