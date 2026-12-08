@@ -1,67 +1,21 @@
 {
   "dataset": "dax",
-  "current_date": "2026-12-07",
-  "previous_date": "2026-12-04",
-  "added": [
-    {
-      "dataset": "dax",
-      "as_of_date": "2026-12-07",
-      "as_of_utc": "2026-12-07T17:18:00.787Z",
-      "name": "HOCHTIEF AG",
-      "entity_key": "HOCHTIEF AG",
-      "symbol": null,
-      "source_ticker": null,
-      "bbg_ticker": null,
-      "price": null,
-      "change": null,
-      "change_pct": -1.31,
-      "currency": null,
-      "weight": null,
-      "market_cap_m": 28560.0,
-      "extra": {
-        "change_5d_pct": null,
-        "ytd_pct": null
-      }
-    }
-  ],
-  "removed": [
-    {
-      "dataset": "dax",
-      "as_of_date": "2026-12-04",
-      "as_of_utc": "2026-12-04T19:28:21.208Z",
-      "name": "PAH3.DE",
-      "entity_key": "PAH3:GR",
-      "symbol": "PAH3",
-      "source_ticker": null,
-      "bbg_ticker": "PAH3:GR",
-      "price": null,
-      "change": 0.06999969482421875,
-      "change_pct": null,
-      "currency": null,
-      "weight": null,
-      "market_cap_m": null,
-      "extra": {
-        "change_5d_pct": null,
-        "ytd_pct": null
-      }
-    }
-  ],
+  "current_date": "2026-12-08",
+  "previous_date": "2026-12-07",
+  "added": [],
+  "removed": [],
   "changed": [
     {
       "entity_key": "ADS:GR",
       "name": "ADIDAS AG",
       "fields": {
-        "change": {
-          "previous": 0.45001220703125,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.41
+          "previous": 0.41,
+          "current": -0.99
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 32070.0
+          "previous": 32070.0,
+          "current": 32290.0
         }
       }
     },
@@ -69,17 +23,13 @@
       "entity_key": "AIR:GR",
       "name": "AIRBUS SE",
       "fields": {
-        "change": {
-          "previous": -2.0,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -1.19
+          "previous": -1.19,
+          "current": -0.85
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 172000.0
+          "previous": 172000.0,
+          "current": 170000.0
         }
       }
     },
@@ -87,17 +37,13 @@
       "entity_key": "ALV:GR",
       "name": "ALLIANZ SE",
       "fields": {
-        "change": {
-          "previous": 3.29998779296875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.88
+          "previous": 0.88,
+          "current": -0.34
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 190000.0
+          "previous": 190000.0,
+          "current": 192000.0
         }
       }
     },
@@ -105,17 +51,13 @@
       "entity_key": "BAS:GR",
       "name": "BASF SE",
       "fields": {
-        "change": {
-          "previous": 0.09000015258789062,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.94
+          "previous": 0.94,
+          "current": 0.31
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 47470.0
+          "previous": 47470.0,
+          "current": 48040.0
         }
       }
     },
@@ -123,17 +65,13 @@
       "entity_key": "BAYN:GR",
       "name": "BAYER AG",
       "fields": {
-        "change": {
-          "previous": 0.6599998474121094,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.76
+          "previous": -0.76,
+          "current": -0.95
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 58820.0
+          "previous": 58820.0,
+          "current": 58530.0
         }
       }
     },
@@ -141,17 +79,13 @@
       "entity_key": "BEI:GR",
       "name": "BEIERSDORF",
       "fields": {
-        "change": {
-          "previous": 0.6999969482421875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.75
+          "previous": 0.75,
+          "current": -1.71
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 19420.0
+          "previous": 19420.0,
+          "current": 19620.0
         }
       }
     },
@@ -159,17 +93,13 @@
       "entity_key": "BMW:GR",
       "name": "BMW AG",
       "fields": {
-        "change": {
-          "previous": 0.8800010681152344,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.42
+          "previous": 0.42,
+          "current": -1.39
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 36780.0
+          "previous": 36780.0,
+          "current": 37030.0
         }
       }
     },
@@ -177,17 +107,13 @@
       "entity_key": "BNR:GR",
       "name": "BRENNTAG SE",
       "fields": {
-        "change": {
-          "previous": -0.17999649047851562,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.18
+          "previous": 0.18,
+          "current": -0.21
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 8880.0
+          "previous": 8880.0,
+          "current": 8920.0
         }
       }
     },
@@ -195,17 +121,13 @@
       "entity_key": "CBK:GR",
       "name": "COMMERZBANK AG",
       "fields": {
-        "change": {
-          "previous": -0.6299991607666016,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -1.56
+          "previous": -1.56,
+          "current": -0.19
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 36830.0
+          "previous": 36830.0,
+          "current": 36360.0
         }
       }
     },
@@ -213,17 +135,13 @@
       "entity_key": "CON:GR",
       "name": "CONTINENTAL AG",
       "fields": {
-        "change": {
-          "previous": 0.1999969482421875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.08
+          "previous": 0.08,
+          "current": 1.08
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 15990.0
+          "previous": 15990.0,
+          "current": 16050.0
         }
       }
     },
@@ -231,17 +149,13 @@
       "entity_key": "DB1:GR",
       "name": "DEUTSCHE BÖRSE AG",
       "fields": {
-        "change": {
-          "previous": 7.899993896484375,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.03
+          "previous": -0.03,
+          "current": 0.0
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 62200.0
+          "previous": 62200.0,
+          "current": 62350.0
         }
       }
     },
@@ -249,17 +163,13 @@
       "entity_key": "DBK:GR",
       "name": "DEUTSCHE BANK AG",
       "fields": {
-        "change": {
-          "previous": -0.5300006866455078,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.61
+          "previous": 0.61,
+          "current": 0.13
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 60540.0
+          "previous": 60540.0,
+          "current": 61080.0
         }
       }
     },
@@ -267,17 +177,13 @@
       "entity_key": "DHL:GR",
       "name": "DHL GROUP",
       "fields": {
-        "change": {
-          "previous": 0.2599983215332031,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.6
+          "previous": 0.6,
+          "current": 0.37
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 71790.0
+          "previous": 71790.0,
+          "current": 72420.0
         }
       }
     },
@@ -285,17 +191,9 @@
       "entity_key": "DTE:GR",
       "name": "DEUTSCHE TELEKOM AG",
       "fields": {
-        "change": {
-          "previous": 0.3299999237060547,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.11
-        },
-        "market_cap_m": {
-          "previous": null,
-          "current": 141000.0
+          "previous": -0.11,
+          "current": -1.06
         }
       }
     },
@@ -303,17 +201,13 @@
       "entity_key": "DTG:GR",
       "name": "DAIMLER TRUCK HOLDING AG",
       "fields": {
-        "change": {
-          "previous": 0.24000167846679688,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -1.41
+          "previous": -1.41,
+          "current": 0.13
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 37440.0
+          "previous": 37440.0,
+          "current": 37010.0
         }
       }
     },
@@ -321,17 +215,13 @@
       "entity_key": "ENR:GR",
       "name": "SIEMENS ENERGY AG",
       "fields": {
-        "change": {
-          "previous": -3.3400115966796875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -2.65
+          "previous": -2.65,
+          "current": -0.09
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 121000.0
+          "previous": 121000.0,
+          "current": 118000.0
         }
       }
     },
@@ -339,17 +229,13 @@
       "entity_key": "EOAN:GR",
       "name": "EON SE",
       "fields": {
-        "change": {
-          "previous": 0.21000099182128906,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 1.22
+          "previous": 1.22,
+          "current": -0.79
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 54600.0
+          "previous": 54600.0,
+          "current": 55420.0
         }
       }
     },
@@ -357,17 +243,13 @@
       "entity_key": "FME:GR",
       "name": "FRESENIUS MEDICAL CARE AG",
       "fields": {
-        "change": {
-          "previous": 0.7999992370605469,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.6
+          "previous": 0.6,
+          "current": -0.65
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 10620.0
+          "previous": 10620.0,
+          "current": 10720.0
         }
       }
     },
@@ -375,17 +257,13 @@
       "entity_key": "FRE:GR",
       "name": "FRESENIUS SE & CO. KGAA",
       "fields": {
-        "change": {
-          "previous": 0.9500007629394531,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.22
+          "previous": -0.22,
+          "current": -1.0
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 32509.999999999996
+          "previous": 32509.999999999996,
+          "current": 32500.0
         }
       }
     },
@@ -393,17 +271,9 @@
       "entity_key": "G1A:GR",
       "name": "GEA GROUP AG",
       "fields": {
-        "change": {
-          "previous": 0.25,
-          "current": null
-        },
-        "change_pct": {
-          "previous": null,
-          "current": -0.14
-        },
         "market_cap_m": {
-          "previous": null,
-          "current": 12680.0
+          "previous": 12680.0,
+          "current": 12700.0
         }
       }
     },
@@ -411,17 +281,13 @@
       "entity_key": "G24:GR",
       "name": "SCOUT24 SE",
       "fields": {
-        "change": {
-          "previous": 2.4499969482421875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.8
+          "previous": 0.8,
+          "current": 1.3
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 6460.0
+          "previous": 6460.0,
+          "current": 6530.0
         }
       }
     },
@@ -429,17 +295,13 @@
       "entity_key": "HEI:GR",
       "name": "HEIDELBERG MATERIALS AG",
       "fields": {
-        "change": {
-          "previous": 4.0,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.71
+          "previous": -0.71,
+          "current": -0.35
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 35770.0
+          "previous": 35770.0,
+          "current": 35610.0
         }
       }
     },
@@ -447,17 +309,13 @@
       "entity_key": "HEN3:GR",
       "name": "HENKEL AG & CO. KGAA",
       "fields": {
-        "change": {
-          "previous": -0.29999542236328125,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.29
+          "previous": -0.29,
+          "current": 0.31
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 36760.0
+          "previous": 36760.0,
+          "current": 36800.0
         }
       }
     },
@@ -465,17 +323,27 @@
       "entity_key": "HNR1:GR",
       "name": "HANNOVER RE",
       "fields": {
-        "change": {
-          "previous": 3.199981689453125,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 1.7
+          "previous": 1.7,
+          "current": 0.33
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 38480.0
+          "previous": 38480.0,
+          "current": 39240.0
+        }
+      }
+    },
+    {
+      "entity_key": "HOCHTIEF AG",
+      "name": "HOCHTIEF AG",
+      "fields": {
+        "change_pct": {
+          "previous": -1.31,
+          "current": 0.41
+        },
+        "market_cap_m": {
+          "previous": 28560.0,
+          "current": 28260.0
         }
       }
     },
@@ -483,17 +351,13 @@
       "entity_key": "IFX:GR",
       "name": "INFINEON TECHNOLOGIES AG",
       "fields": {
-        "change": {
-          "previous": -0.8300018310546875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -3.48
+          "previous": -3.48,
+          "current": 0.82
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 66300.0
+          "previous": 66300.0,
+          "current": 64170.0
         }
       }
     },
@@ -501,17 +365,13 @@
       "entity_key": "MBG:GR",
       "name": "MERCEDES-BENZ GROUP AG",
       "fields": {
-        "change": {
-          "previous": 0.24499893188476562,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.09
+          "previous": 0.09,
+          "current": -1.52
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 37150.0
+          "previous": 37150.0,
+          "current": 37280.0
         }
       }
     },
@@ -519,17 +379,13 @@
       "entity_key": "MRK:GR",
       "name": "MERCK KGAA",
       "fields": {
-        "change": {
-          "previous": 1.600006103515625,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.28
+          "previous": -0.28,
+          "current": -0.19
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 74930.0
+          "previous": 74930.0,
+          "current": 74920.0
         }
       }
     },
@@ -537,17 +393,13 @@
       "entity_key": "MTX:GR",
       "name": "MTU AERO ENGINES AG",
       "fields": {
-        "change": {
-          "previous": 0.399993896484375,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.41
+          "previous": -0.41,
+          "current": -1.69
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 20140.0
+          "previous": 20140.0,
+          "current": 20120.0
         }
       }
     },
@@ -555,17 +407,13 @@
       "entity_key": "MUV2:GR",
       "name": "MUNICH RE",
       "fields": {
-        "change": {
-          "previous": 1.4000244140625,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 1.96
+          "previous": 1.96,
+          "current": 0.24
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 76790.0
+          "previous": 76790.0,
+          "current": 78510.0
         }
       }
     },
@@ -573,17 +421,13 @@
       "entity_key": "QIA:GR",
       "name": "QIAGEN N.V.",
       "fields": {
-        "change": {
-          "previous": 0.06999969482421875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.13
+          "previous": 0.13,
+          "current": -0.25
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 10160.0
+          "previous": 10160.0,
+          "current": 10190.0
         }
       }
     },
@@ -591,17 +435,13 @@
       "entity_key": "RHM:GR",
       "name": "RHEINMETALL AG",
       "fields": {
-        "change": {
-          "previous": 34.79998779296875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -2.76
+          "previous": -2.76,
+          "current": -0.91
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 40480.0
+          "previous": 40480.0,
+          "current": 39470.0
         }
       }
     },
@@ -609,17 +449,13 @@
       "entity_key": "RWE:GR",
       "name": "RWE AG",
       "fields": {
-        "change": {
-          "previous": 0.07999801635742188,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -1.31
+          "previous": -1.31,
+          "current": -0.27
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 46950.0
+          "previous": 46950.0,
+          "current": 46460.0
         }
       }
     },
@@ -627,17 +463,13 @@
       "entity_key": "SAP:GR",
       "name": "SAP SE",
       "fields": {
-        "change": {
-          "previous": 5.0399932861328125,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.96
+          "previous": -0.96,
+          "current": 0.91
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 239000.0
+          "previous": 239000.0,
+          "current": 237000.0
         }
       }
     },
@@ -645,17 +477,13 @@
       "entity_key": "SHL:GR",
       "name": "SIEMENS HEALTHINEERS AG",
       "fields": {
-        "change": {
-          "previous": 0.9500007629394531,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.43
+          "previous": 0.43,
+          "current": -0.49
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 54000.0
+          "previous": 54000.0,
+          "current": 54370.0
         }
       }
     },
@@ -663,17 +491,13 @@
       "entity_key": "SIE:GR",
       "name": "SIEMENS AG",
       "fields": {
-        "change": {
-          "previous": -1.45001220703125,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -1.03
+          "previous": -1.03,
+          "current": -0.04
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 223000.0
+          "previous": 223000.0,
+          "current": 221000.0
         }
       }
     },
@@ -681,17 +505,13 @@
       "entity_key": "SY1:GR",
       "name": "SYMRISE AG",
       "fields": {
-        "change": {
-          "previous": 0.5800018310546875,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.04
+          "previous": 0.04,
+          "current": 0.16
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 14480.0
+          "previous": 14480.0,
+          "current": 14520.0
         }
       }
     },
@@ -699,17 +519,13 @@
       "entity_key": "VNA:GR",
       "name": "VONOVIA SE",
       "fields": {
-        "change": {
-          "previous": 0.12000083923339844,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.88
+          "previous": 0.88,
+          "current": -0.33
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 16630.0
+          "previous": 16630.0,
+          "current": 16820.0
         }
       }
     },
@@ -717,17 +533,13 @@
       "entity_key": "VOW3:GR",
       "name": "VOLKSWAGEN AG",
       "fields": {
-        "change": {
-          "previous": -0.5999984741210938,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": -0.47
+          "previous": -0.47,
+          "current": -0.19
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 34840.0
+          "previous": 34840.0,
+          "current": 34720.0
         }
       }
     },
@@ -735,26 +547,22 @@
       "entity_key": "ZAL:GR",
       "name": "ZALANDO SE",
       "fields": {
-        "change": {
-          "previous": -0.48999977111816406,
-          "current": null
-        },
         "change_pct": {
-          "previous": null,
-          "current": 0.88
+          "previous": 0.88,
+          "current": 0.28
         },
         "market_cap_m": {
-          "previous": null,
-          "current": 7400.0
+          "previous": 7400.0,
+          "current": 7490.0
         }
       }
     }
   ],
   "summary": {
-    "added_count": 1,
-    "removed_count": 1,
+    "added_count": 0,
+    "removed_count": 0,
     "row_count_delta": 0,
-    "common_count": 39,
-    "changed_count": 39
+    "common_count": 40,
+    "changed_count": 40
   }
 }
