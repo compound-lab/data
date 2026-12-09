@@ -2,7 +2,7 @@
   "dataset": "indices",
   "kind": "summary",
   "as_of_date": "2026-12-09",
-  "as_of_utc": "2026-12-09T17:25:01.001Z",
+  "as_of_utc": "2026-12-09T21:55:01.197Z",
   "summary": {
     "indices": [
       {
@@ -14,12 +14,12 @@
         "quote_date": null,
         "quote_time": null,
         "symbol": null,
-        "advancers": null,
-        "decliners": null,
-        "unchanged": null,
-        "total": null,
+        "advancers": 242,
+        "decliners": 258,
+        "unchanged": 0,
+        "total": 501,
         "source_headlines": "yahoo/yfinance",
-        "source_breadth": null
+        "source_breadth": "Barchart (Download)"
       },
       {
         "index": "Nasdaq 100",
@@ -105,19 +105,19 @@
   },
   "raw": {
     "index_headlines": {
-      "ts": "2026-12-09T17:18:01.292537+00:00",
+      "ts": "2026-12-09T21:53:01.231645+00:00",
       "dateUK": "2026-12-09",
       "source": "yahoo/yfinance",
       "indices": [
         {
           "Name": "S&P 500",
           "Symbol": "^GSPC",
-          "Price": 7241.58984375,
+          "Price": 7258.06982421875,
           "PrevClose": 7256.77978515625,
-          "Change": -15.18994140625,
-          "PctChange": -0.20932068845910193,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
-          "QuoteTimestamp": "2026-12-09T17:18:03+00:00",
+          "Change": 1.2900390625,
+          "PctChange": 0.017777018191164846,
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
+          "QuoteTimestamp": "2026-12-09T21:52:42+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
           "Source": "yahoo/yfinance",
@@ -126,12 +126,12 @@
         {
           "Name": "Nasdaq 100",
           "Symbol": "^NDX",
-          "Price": 26731.224609375,
+          "Price": 26852.439453125,
           "PrevClose": 26693.75390625,
-          "Change": 37.470703125,
-          "PctChange": 0.14037255028498152,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
-          "QuoteTimestamp": "2026-12-09T17:18:00+00:00",
+          "Change": 158.685546875,
+          "PctChange": 0.5944669581967106,
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
+          "QuoteTimestamp": "2026-12-09T21:53:02+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
           "Source": "yahoo/yfinance",
@@ -144,7 +144,7 @@
           "PrevClose": 10951.5498046875,
           "Change": 26.6201171875,
           "PctChange": 0.24307168996397216,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:30+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -158,8 +158,8 @@
           "PrevClose": 8318.6201171875,
           "Change": 57.16015625,
           "PctChange": 0.6871350710185534,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
-          "QuoteTimestamp": "2026-12-09T17:00:01+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
+          "QuoteTimestamp": "2026-12-09T17:05:02+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
           "Source": "yahoo/yfinance",
@@ -172,7 +172,7 @@
           "PrevClose": 25752.619140625,
           "Change": 222.640625,
           "PctChange": 0.8645358508361672,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T17:00:00+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -186,7 +186,7 @@
           "PrevClose": 19420.0,
           "Change": 47.19921875,
           "PctChange": 0.2430443807929969,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:30+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -196,12 +196,12 @@
         {
           "Name": "TSX Composite",
           "Symbol": "^GSPTSE",
-          "Price": 35580.26953125,
+          "Price": 35679.23828125,
           "PrevClose": 35425.33984375,
-          "Change": 154.9296875,
-          "PctChange": 0.4373414289978473,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
-          "QuoteTimestamp": "2026-12-09T17:18:01+00:00",
+          "Change": 253.8984375,
+          "PctChange": 0.7167141899551731,
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
+          "QuoteTimestamp": "2026-12-09T21:20:01+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
           "Source": "yahoo/yfinance",
@@ -216,7 +216,7 @@
           "PrevClose": 6865.5,
           "Change": 40.5,
           "PctChange": 0.589906051999126,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T12:06:09+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -230,7 +230,7 @@
           "PrevClose": 38035.0,
           "Change": 277.5,
           "PctChange": 0.729591166031287,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T15:59:20+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -244,7 +244,7 @@
           "PrevClose": 1069.5999755859375,
           "Change": 2.800048828125,
           "PctChange": 0.26178467577012665,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:16+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -258,7 +258,7 @@
           "PrevClose": 42270.0,
           "Change": 90.0,
           "PctChange": 0.21291696238466998,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T15:55:37+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -272,7 +272,7 @@
           "PrevClose": 5535.5,
           "Change": 15.25,
           "PctChange": 0.27549453527233314,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:22+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -286,7 +286,7 @@
           "PrevClose": 49836.796875,
           "Change": 452.203125,
           "PctChange": 0.9073679557179606,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:18+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -300,7 +300,7 @@
           "PrevClose": 23312.5,
           "Change": 68.5,
           "PctChange": 0.2938337801608579,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T15:28:23+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -314,7 +314,7 @@
           "PrevClose": 10673.0,
           "Change": 26.0,
           "PctChange": 0.24360535931790497,
-          "Timestamp": "2026-12-09T17:18:01.292537+00:00",
+          "Timestamp": "2026-12-09T21:53:01.231645+00:00",
           "QuoteTimestamp": "2026-12-09T16:35:19+00:00",
           "QuoteTimestampRaw": null,
           "DateUK": "2026-12-09",
@@ -325,7 +325,7 @@
       "errors": []
     },
     "index_breadth": {
-      "ts": "2026-12-09T17:25:01.001Z",
+      "ts": "2026-12-09T21:55:01.197Z",
       "dateUK": "2026-12-09",
       "rows": [
         {
@@ -337,7 +337,7 @@
           "Unchanged": 1,
           "Unknown": 0,
           "InputFile": "cac40-constituents-261209.json",
-          "Timestamp": "2026-12-09T17:25:01.001Z",
+          "Timestamp": "2026-12-09T21:55:01.197Z",
           "DateUK": "2026-12-09"
         },
         {
@@ -349,7 +349,7 @@
           "Unchanged": 0,
           "Unknown": 0,
           "InputFile": "dax-constituents-261209.json",
-          "Timestamp": "2026-12-09T17:25:01.001Z",
+          "Timestamp": "2026-12-09T21:55:01.197Z",
           "DateUK": "2026-12-09"
         },
         {
@@ -361,7 +361,7 @@
           "Unchanged": 0,
           "Unknown": 1,
           "InputFile": "ftse100-lse-constituents-261209.json",
-          "Timestamp": "2026-12-09T17:25:01.001Z",
+          "Timestamp": "2026-12-09T21:55:01.197Z",
           "DateUK": "2026-12-09"
         },
         {
@@ -373,29 +373,23 @@
           "Unchanged": 0,
           "Unknown": 1,
           "InputFile": "ibex35-constituents-261209.json",
-          "Timestamp": "2026-12-09T17:25:01.001Z",
+          "Timestamp": "2026-12-09T21:55:01.197Z",
+          "DateUK": "2026-12-09"
+        },
+        {
+          "Index": "S&P 500",
+          "Source": "Barchart (Download)",
+          "Total": 501,
+          "Up": 242,
+          "Down": 258,
+          "Unchanged": 0,
+          "Unknown": 1,
+          "InputFile": "sp500-barchart-download-components-261209.json",
+          "Timestamp": "2026-12-09T21:55:01.197Z",
           "DateUK": "2026-12-09"
         }
       ],
       "errors": [
-        {
-          "index": "S&P 500",
-          "source": "Barchart (Download)",
-          "prefix": "sp500-barchart-download-components-",
-          "changeField": "percentChange",
-          "kind": "constituents",
-          "exts": [
-            ".json"
-          ],
-          "symbolField": "symbol",
-          "excludeSymbols": [
-            "NWSA",
-            "FOXA",
-            "GOOGL"
-          ],
-          "error": "missing input file",
-          "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
-        },
         {
           "index": "Nasdaq",
           "source": "TradingView (tvDatafeed)",

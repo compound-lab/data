@@ -2,9 +2,9 @@
   "dataset": "index_breadth",
   "kind": "raw",
   "as_of_date": "2026-12-09",
-  "as_of_utc": "2026-12-09T17:25:01.001Z",
+  "as_of_utc": "2026-12-09T21:55:01.197Z",
   "raw": {
-    "ts": "2026-12-09T17:25:01.001Z",
+    "ts": "2026-12-09T21:55:01.197Z",
     "dateUK": "2026-12-09",
     "rows": [
       {
@@ -16,7 +16,7 @@
         "Unchanged": 1,
         "Unknown": 0,
         "InputFile": "cac40-constituents-261209.json",
-        "Timestamp": "2026-12-09T17:25:01.001Z",
+        "Timestamp": "2026-12-09T21:55:01.197Z",
         "DateUK": "2026-12-09"
       },
       {
@@ -28,7 +28,7 @@
         "Unchanged": 0,
         "Unknown": 0,
         "InputFile": "dax-constituents-261209.json",
-        "Timestamp": "2026-12-09T17:25:01.001Z",
+        "Timestamp": "2026-12-09T21:55:01.197Z",
         "DateUK": "2026-12-09"
       },
       {
@@ -40,7 +40,7 @@
         "Unchanged": 0,
         "Unknown": 1,
         "InputFile": "ftse100-lse-constituents-261209.json",
-        "Timestamp": "2026-12-09T17:25:01.001Z",
+        "Timestamp": "2026-12-09T21:55:01.197Z",
         "DateUK": "2026-12-09"
       },
       {
@@ -52,29 +52,23 @@
         "Unchanged": 0,
         "Unknown": 1,
         "InputFile": "ibex35-constituents-261209.json",
-        "Timestamp": "2026-12-09T17:25:01.001Z",
+        "Timestamp": "2026-12-09T21:55:01.197Z",
+        "DateUK": "2026-12-09"
+      },
+      {
+        "Index": "S&P 500",
+        "Source": "Barchart (Download)",
+        "Total": 501,
+        "Up": 242,
+        "Down": 258,
+        "Unchanged": 0,
+        "Unknown": 1,
+        "InputFile": "sp500-barchart-download-components-261209.json",
+        "Timestamp": "2026-12-09T21:55:01.197Z",
         "DateUK": "2026-12-09"
       }
     ],
     "errors": [
-      {
-        "index": "S&P 500",
-        "source": "Barchart (Download)",
-        "prefix": "sp500-barchart-download-components-",
-        "changeField": "percentChange",
-        "kind": "constituents",
-        "exts": [
-          ".json"
-        ],
-        "symbolField": "symbol",
-        "excludeSymbols": [
-          "NWSA",
-          "FOXA",
-          "GOOGL"
-        ],
-        "error": "missing input file",
-        "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
-      },
       {
         "index": "Nasdaq",
         "source": "TradingView (tvDatafeed)",
