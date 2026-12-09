@@ -2,21 +2,21 @@
   "dataset": "index_breadth",
   "kind": "raw",
   "as_of_date": "2026-12-09",
-  "as_of_utc": "2026-12-09T16:11:00.601Z",
+  "as_of_utc": "2026-12-09T17:25:01.001Z",
   "raw": {
-    "ts": "2026-12-09T16:11:00.601Z",
+    "ts": "2026-12-09T17:25:01.001Z",
     "dateUK": "2026-12-09",
     "rows": [
       {
         "Index": "CAC 40",
         "Source": "Euronext",
         "Total": 40,
-        "Up": 34,
-        "Down": 6,
-        "Unchanged": 0,
+        "Up": 29,
+        "Down": 10,
+        "Unchanged": 1,
         "Unknown": 0,
         "InputFile": "cac40-constituents-261209.json",
-        "Timestamp": "2026-12-09T16:11:00.601Z",
+        "Timestamp": "2026-12-09T17:25:01.001Z",
         "DateUK": "2026-12-09"
       },
       {
@@ -28,31 +28,31 @@
         "Unchanged": 0,
         "Unknown": 0,
         "InputFile": "dax-constituents-261209.json",
-        "Timestamp": "2026-12-09T16:11:00.601Z",
+        "Timestamp": "2026-12-09T17:25:01.001Z",
         "DateUK": "2026-12-09"
       },
       {
         "Index": "FTSE 100",
         "Source": "LSE",
         "Total": 100,
-        "Up": 66,
-        "Down": 33,
+        "Up": 60,
+        "Down": 39,
         "Unchanged": 0,
         "Unknown": 1,
         "InputFile": "ftse100-lse-constituents-261209.json",
-        "Timestamp": "2026-12-09T16:11:00.601Z",
+        "Timestamp": "2026-12-09T17:25:01.001Z",
         "DateUK": "2026-12-09"
       },
       {
         "Index": "IBEX 35",
         "Source": "BME Exchange",
         "Total": 35,
-        "Up": 25,
-        "Down": 9,
+        "Up": 22,
+        "Down": 12,
         "Unchanged": 0,
         "Unknown": 1,
         "InputFile": "ibex35-constituents-261209.json",
-        "Timestamp": "2026-12-09T16:11:00.601Z",
+        "Timestamp": "2026-12-09T17:25:01.001Z",
         "DateUK": "2026-12-09"
       }
     ],
