@@ -1,0 +1,439 @@
+{
+  "dataset": "indices",
+  "kind": "summary",
+  "as_of_date": "2026-12-09",
+  "as_of_utc": "2026-12-09T16:11:00.601Z",
+  "summary": {
+    "indices": [
+      {
+        "index": "S&P 500",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": null,
+        "decliners": null,
+        "unchanged": null,
+        "total": null,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": null
+      },
+      {
+        "index": "Nasdaq 100",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": null,
+        "decliners": null,
+        "unchanged": null,
+        "total": null,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": null
+      },
+      {
+        "index": "FTSE 100",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": 66,
+        "decliners": 33,
+        "unchanged": 0,
+        "total": 100,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": "LSE"
+      },
+      {
+        "index": "CAC 40",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": 34,
+        "decliners": 6,
+        "unchanged": 0,
+        "total": 40,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": "Euronext"
+      },
+      {
+        "index": "DAX",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": 29,
+        "decliners": 11,
+        "unchanged": 0,
+        "total": 40,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": "Yahoo Finance (fallback)"
+      },
+      {
+        "index": "IBEX 35",
+        "price": null,
+        "change": null,
+        "change_pct": null,
+        "prev_close": null,
+        "quote_date": null,
+        "quote_time": null,
+        "symbol": null,
+        "advancers": 25,
+        "decliners": 9,
+        "unchanged": 0,
+        "total": 35,
+        "source_headlines": "yahoo/yfinance",
+        "source_breadth": "BME Exchange"
+      }
+    ]
+  },
+  "raw": {
+    "index_headlines": {
+      "ts": "2026-12-09T16:10:53.925516+00:00",
+      "dateUK": "2026-12-09",
+      "source": "yahoo/yfinance",
+      "indices": [
+        {
+          "Name": "S&P 500",
+          "Symbol": "^GSPC",
+          "Price": 7266.85986328125,
+          "PrevClose": 7256.77978515625,
+          "Change": 10.080078125,
+          "PctChange": 0.13890566371627824,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T16:10:55+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "Nasdaq 100",
+          "Symbol": "^NDX",
+          "Price": 26879.583984375,
+          "PrevClose": 26693.75390625,
+          "Change": 185.830078125,
+          "PctChange": 0.6961556579027661,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T16:10:51+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "FTSE 100",
+          "Symbol": "^FTSE",
+          "Price": 11011.6796875,
+          "PrevClose": 10951.5498046875,
+          "Change": 60.1298828125,
+          "PctChange": 0.5490536397575722,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:54+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "CAC 40",
+          "Symbol": "^FCHI",
+          "Price": 8403.080078125,
+          "PrevClose": 8318.6201171875,
+          "Change": 84.4599609375,
+          "PctChange": 1.0153121521079345,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:45+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "DAX",
+          "Symbol": "^GDAXI",
+          "Price": 26066.240234375,
+          "PrevClose": 25752.619140625,
+          "Change": 313.62109375,
+          "PctChange": 1.2178221253435917,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:56+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "IBEX 35",
+          "Symbol": "^IBEX",
+          "Price": 19528.5,
+          "PrevClose": 19420.0,
+          "Change": 108.5,
+          "PctChange": 0.55870236869207,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:50+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "TSX Composite",
+          "Symbol": "^GSPTSE",
+          "Price": 35647.390625,
+          "PrevClose": 35425.33984375,
+          "Change": 222.05078125,
+          "PctChange": 0.6268134116126929,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T16:10:46+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        }
+      ],
+      "etfs": [
+        {
+          "Name": "CAC 40 ETF (UK)",
+          "Symbol": "CACX.L",
+          "Price": 6873.02001953125,
+          "PrevClose": 6865.5,
+          "Change": 7.52001953125,
+          "PctChange": 0.10953345759595076,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T12:06:09+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "DAX ETF (UK)",
+          "Symbol": "CG1.L",
+          "Price": 38085.0,
+          "PrevClose": 38035.0,
+          "Change": 50.0,
+          "PctChange": 0.13145786775338505,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T12:01:46+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "FTSE 100 ETF (UK)",
+          "Symbol": "ISF.L",
+          "Price": 1075.800048828125,
+          "PrevClose": 1069.5999755859375,
+          "Change": 6.2000732421875,
+          "PctChange": 0.579662807003248,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:36+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "IBEX 35 ETF (UK)",
+          "Symbol": "CS1.L",
+          "Price": 42445.0,
+          "PrevClose": 42270.0,
+          "Change": 175.0,
+          "PctChange": 0.41400520463685825,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:37+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "S&P 500 ETF (UK)",
+          "Symbol": "IUSA.L",
+          "Price": 5555.25,
+          "PrevClose": 5535.5,
+          "Change": 19.75,
+          "PctChange": 0.356788004696956,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:30+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "Nasdaq 100 ETF (UK)",
+          "Symbol": "EQQQ.L",
+          "Price": 50370.0,
+          "PrevClose": 49836.796875,
+          "Change": 533.203125,
+          "PctChange": 1.0698984654599153,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:38+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "TSX / Canada ETF (UK)",
+          "Symbol": "CSCA.L",
+          "Price": 23416.0,
+          "PrevClose": 23312.5,
+          "Change": 103.5,
+          "PctChange": 0.4439678284182306,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:28:23+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        },
+        {
+          "Name": "MSCI World ETF (UK)",
+          "Symbol": "SWDA.L",
+          "Price": 10713.7646484375,
+          "PrevClose": 10673.0,
+          "Change": 40.7646484375,
+          "PctChange": 0.38194180115712545,
+          "Timestamp": "2026-12-09T16:10:53.925516+00:00",
+          "QuoteTimestamp": "2026-12-09T15:55:53+00:00",
+          "QuoteTimestampRaw": null,
+          "DateUK": "2026-12-09",
+          "Source": "yahoo/yfinance",
+          "Method": "fast_info"
+        }
+      ],
+      "errors": []
+    },
+    "index_breadth": {
+      "ts": "2026-12-09T16:11:00.601Z",
+      "dateUK": "2026-12-09",
+      "rows": [
+        {
+          "Index": "CAC 40",
+          "Source": "Euronext",
+          "Total": 40,
+          "Up": 34,
+          "Down": 6,
+          "Unchanged": 0,
+          "Unknown": 0,
+          "InputFile": "cac40-constituents-261209.json",
+          "Timestamp": "2026-12-09T16:11:00.601Z",
+          "DateUK": "2026-12-09"
+        },
+        {
+          "Index": "DAX",
+          "Source": "Yahoo Finance (fallback)",
+          "Total": 40,
+          "Up": 29,
+          "Down": 11,
+          "Unchanged": 0,
+          "Unknown": 0,
+          "InputFile": "dax-constituents-261209.json",
+          "Timestamp": "2026-12-09T16:11:00.601Z",
+          "DateUK": "2026-12-09"
+        },
+        {
+          "Index": "FTSE 100",
+          "Source": "LSE",
+          "Total": 100,
+          "Up": 66,
+          "Down": 33,
+          "Unchanged": 0,
+          "Unknown": 1,
+          "InputFile": "ftse100-lse-constituents-261209.json",
+          "Timestamp": "2026-12-09T16:11:00.601Z",
+          "DateUK": "2026-12-09"
+        },
+        {
+          "Index": "IBEX 35",
+          "Source": "BME Exchange",
+          "Total": 35,
+          "Up": 25,
+          "Down": 9,
+          "Unchanged": 0,
+          "Unknown": 1,
+          "InputFile": "ibex35-constituents-261209.json",
+          "Timestamp": "2026-12-09T16:11:00.601Z",
+          "DateUK": "2026-12-09"
+        }
+      ],
+      "errors": [
+        {
+          "index": "S&P 500",
+          "source": "Barchart (Download)",
+          "prefix": "sp500-barchart-download-components-",
+          "changeField": "percentChange",
+          "kind": "constituents",
+          "exts": [
+            ".json"
+          ],
+          "symbolField": "symbol",
+          "excludeSymbols": [
+            "NWSA",
+            "FOXA",
+            "GOOGL"
+          ],
+          "error": "missing input file",
+          "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
+        },
+        {
+          "index": "Nasdaq",
+          "source": "TradingView (tvDatafeed)",
+          "prefix": "nasdaq-breadth-tv-",
+          "changeField": null,
+          "kind": "tvBreadth",
+          "exts": [
+            ".json"
+          ],
+          "error": "missing input file",
+          "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
+        },
+        {
+          "index": "NYSE",
+          "source": "TradingView (tvDatafeed)",
+          "prefix": "nyse-breadth-tv-",
+          "changeField": null,
+          "kind": "tvBreadth",
+          "exts": [
+            ".json"
+          ],
+          "defaultUnchanged": 0,
+          "error": "missing input file",
+          "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
+        },
+        {
+          "index": "TSX",
+          "source": "TradingView (tvDatafeed)",
+          "prefix": "tsx-breadth-tv-",
+          "changeField": null,
+          "kind": "tvBreadth",
+          "exts": [
+            ".json"
+          ],
+          "error": "missing input file",
+          "lookedIn": "/home/henry/mission-control/daily/2026-12-09"
+        }
+      ]
+    }
+  }
+}
